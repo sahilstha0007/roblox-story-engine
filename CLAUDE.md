@@ -25,8 +25,30 @@ Most people using this folder are beginners: often young, often new to coding an
 | wants a video, has an idea or a script, says "make a video" | `make-town-video` |
 | wants ideas, a script, a hook or a title | `town-story-scripts` |
 | wants a new character, different clothes, their own avatar | `new-character` |
+| wants a Roblox catalog item, hair, hat or accessory, or fetched items clip/sink into the head or poke through the body | `fetch-items` |
 
 If `settings.json` does not exist yet, the user has not been set up: start with the `setup` skill before anything else.
+
+### Engineering skills (`.opencode/skills/`, commands in `.opencode/commands/`)
+
+Installed from `addyosmani/agent-skills`, `karpathy/autoresearch` and `anthropics/claude-cookbooks`. When the task
+matches one, load it with the `skill` tool before acting; follow its workflow fully.
+
+| when the work is... | skill | command |
+|---|---|---|
+| a feature or behaviour change with no spec yet | `spec-driven-development` → `planning-and-task-breakdown` → `incremental-implementation` → `test-driven-development` | `/spec` `/plan` `/build` `/test` |
+| a bug, failing test or unexpected behaviour | `debugging-and-error-recovery` | |
+| reviewing changes | `code-review-and-quality` (+ `security-and-hardening`, `performance-optimization`) | `/review` |
+| simplifying / refactoring | `code-simplification` | `/code-simplify` |
+| defining the quality bar once | `constraint-driven-development` | `/constraints` |
+| shipping or releasing | `shipping-and-launch`, `git-workflow-and-versioning` | `/ship` |
+| web/UI work, web perf or accessibility audits | `frontend-ui-engineering`, `performance-optimization`, `accessibility-engineering` | `/webperf` `/a11y` |
+| ambiguous request worth clarifying first | `interview-me`, `idea-refine` | |
+| auditing a notebook | `cookbook-audit` | |
+| autonomous LLM pretraining experiments (needs a single NVIDIA CUDA GPU; this laptop has none) | `autoresearch` | |
+| brand-styled documents, financial ratio analysis or financial models | `applying-brand-guidelines`, `analyzing-financial-statements`, `creating-financial-models` | |
+
+GSD workflow skills (`gsd-*`) are installed globally too; use them for multi-phase milestone planning when asked.
 
 ## The commands (you run these)
 
