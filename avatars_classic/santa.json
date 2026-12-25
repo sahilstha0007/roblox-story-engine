@@ -1,0 +1,20 @@
+{
+  "name": "santa",
+  "role": "santa",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#F2C6A8",
+    "torso": "#F2C6A8",
+    "left_arm": "#F2C6A8",
+    "right_arm": "#F2C6A8",
+    "left_leg": "#F2C6A8",
+    "right_leg": "#F2C6A8"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    115390884320053,
+    9343077757
+  ],
+  "shirt": 11468133809,
+  "pants": 116184411151787
+}

@@ -1,0 +1,130 @@
+{
+  "id": "daniel_new",
+  "engine_name": "daniel_new_r15",
+  "display_name": "Daniel Park (second body)",
+  "rig": "R15",
+  "age": 17,
+  "age_note": "same person as daniel; second body, teen",
+  "role_r6": "Daniel Park (second body) - Lookism",
+  "engine_build": {
+    "height_r15": 1.05,
+    "height_r6_classic": 1.08,
+    "preset": "model_athletic",
+    "gender_cast": "male",
+    "mesh_factors": {
+      "width": 1.04,
+      "depth": 0.99,
+      "head_scale": 1.02,
+      "shoulder": 1.16,
+      "waist": 0.88,
+      "hip_scale": 0.85,
+      "thigh_scale": 0.88,
+      "arm_bulk": 1.04,
+      "leg_bulk": 0.96,
+      "belly": 0.0,
+      "jaw_style": "v_jaw"
+    },
+    "skin": "#EBC19C",
+    "shoes": "#181920",
+    "hair_style": "two_block",
+    "hair_color": "#15161B",
+    "outfit_spec": {
+      "top_style": "blazer",
+      "jacket_color": "#252936",
+      "collar": true,
+      "neckwear": "tie",
+      "neckwear_color": "#14151C",
+      "long_sleeves": true,
+      "shoes_3d": true
+    },
+    "note": "height/preset/mesh factors are the town-engine convention (1.0 = kid); they are NOT Roblox HeightScale values"
+  },
+  "requested_roblox_scales_studio_only": {
+    "HeightScale": 1.0,
+    "WidthScale": 0.85,
+    "HeadScale": 0.95,
+    "BodyTypeScale": 0.3,
+    "ProportionScale": 0.8,
+    "_source": "user_spec"
+  },
+  "roblox_game_settings_unlock_for_this_character": [
+    "WidthScale outside default 0.90-1.05 (this character: 0.85)"
+  ],
+  "body_colors": {
+    "head": "#EBC19C",
+    "torso": "#EBC19C",
+    "left_arm": "#EBC19C",
+    "right_arm": "#EBC19C",
+    "left_leg": "#EBC19C",
+    "right_leg": "#EBC19C"
+  },
+  "face": {
+    "style": "clean narrow eyes, calm/slightly confused, sharp jaw (v_jaw sculpt), neutral mouth, NO glasses",
+    "expression_pack_files": [
+      "limb_head.png (neutral)",
+      "limb_head_blink.png",
+      "limb_head_happy.png",
+      "limb_head_smirk.png",
+      "limb_head_angry.png",
+      "limb_head_shocked.png",
+      "limb_head_sad.png",
+      "limb_head_talking_a.png",
+      "limb_head_talking_o.png"
+    ]
+  },
+  "hair_accessory": {
+    "engine_hair_style": "two_block",
+    "engine_hair_color": "#15161B",
+    "r6_catalog_ids_cached": [
+      119537025570923
+    ],
+    "note": "R15 hair is a sculpted engine mesh (r15_hair_styles.py); the listed IDs are the R6 source accessories only -- do not use them as R15 catalog slots"
+  },
+  "accessories_by_slot": {
+    "hair": "two_block sculpted hair, black #15161B, natural bangs over brows",
+    "face": "none (perfect eyesight)",
+    "neck": "loose black tie (3D neckwear shell)",
+    "shoulder": "TODO shoulder/back: one-strap backpack (scene prop only, no worn accessory)",
+    "front": "none",
+    "back": "TODO backpack body",
+    "waist": "belt painted"
+  },
+  "clothing": {
+    "description": "fitted black blazer (3D shell) over white shirt, loose black tie, black trousers, white sneakers in R6 spec (R15 shoe paint is dark -- see conflicts)",
+    "engine_equivalent": "3D garment shells (r15_clothes.py outfit_spec) + painted body textures; no layered-clothing catalog slots in this engine"
+  },
+  "shoes": "#181920",
+  "marks": [
+    {
+      "mark": "none",
+      "implementation": "no persistent face/hand marks in paint"
+    }
+  ],
+  "animation": {
+    "requested_style": "relaxed upright idle, steady walk; run: smooth athletic stride",
+    "engine_status": "staging/pose note only in this engine -- no per-character idle/walk/run clip asset exists; renderer uses generic locomotion + bounce/moves poses. TODO only if a hero close-up needs a custom retargeted clip."
+  },
+  "voice": {
+    "profile": "calm young male, mid-low pitch, gentle and polite, grows more confident over time",
+    "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+  },
+  "personality": "Polite and earnest; brave by instinct long before he feels confident.",
+  "canonical_flags": [
+    "Canon height 182 cm",
+    "No glasses in second body"
+  ],
+  "conflicts_rule_wins": [
+    "requested id remy NOT used -- remy is bundled cast (rule wins); engine id is daniel_new",
+    "your spec says white sneakers; R15 build shoes=#181920 (dark) while R6 spec/paint used white -- flagged, not silently changed because the approved R15 lineup uses the dark shoe"
+  ],
+  "todo": [
+    "TODO backpack worn accessory",
+    "TODO confirm shoe colour for the era you shoot (white sneaker = early J High, dark shoe = later)"
+  ],
+  "files": {
+    "r6_spec": "avatars_classic/daniel_new.json",
+    "built_r15": "assets/avatars_r15/daniel_new_r15/",
+    "face_r6_256": "assets/generated/faces_classic/daniel_new.png",
+    "face_1024": "assets/generated/faces/daniel_new.png"
+  }
+}

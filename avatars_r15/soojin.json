@@ -1,0 +1,128 @@
+{
+  "id": "soojin",
+  "engine_name": "soojin_r15",
+  "display_name": "Soojin",
+  "rig": "R15",
+  "age": 16,
+  "age_note": "teen J High student (Ep-3 walk-on); exact age not published -- approximate",
+  "role_r6": "Soojin - Lookism (J High student)",
+  "engine_build": {
+    "height_r15": 0.93,
+    "height_r6_classic": 0.96,
+    "preset": "slim",
+    "gender_cast": "female",
+    "mesh_factors": {
+      "width": 1.0,
+      "depth": 1.0,
+      "head_scale": 1.0,
+      "shoulder": 1.0,
+      "waist": 1.0,
+      "hip_scale": 0.97,
+      "thigh_scale": 0.97,
+      "arm_bulk": 0.98,
+      "leg_bulk": 1.0,
+      "belly": 0.0,
+      "jaw_style": "soft_fem"
+    },
+    "skin": "#F4C8A8",
+    "shoes": "#1C1C22",
+    "hair_style": "high_ponytail",
+    "hair_color": "#171820",
+    "outfit_spec": {
+      "collar": true,
+      "neckwear": "bow",
+      "neckwear_color": "#1E2A48",
+      "skirt": true,
+      "skirt_color": "#1C2542",
+      "shoes_3d": true
+    },
+    "note": "height/preset/mesh factors are the town-engine convention (1.0 = kid); they are NOT Roblox HeightScale values"
+  },
+  "requested_roblox_scales_studio_only": {
+    "HeightScale": 0.85,
+    "WidthScale": 0.85,
+    "HeadScale": 1.0,
+    "BodyTypeScale": 0.2,
+    "ProportionScale": 0.5,
+    "_source": "proposed_from_build (user gave Height only)"
+  },
+  "roblox_game_settings_unlock_for_this_character": [
+    "HeightScale min must unlock below 0.90 (this character: 0.85)",
+    "WidthScale outside default 0.90-1.05 (this character: 0.85)"
+  ],
+  "body_colors": {
+    "head": "#F4C8A8",
+    "torso": "#F4C8A8",
+    "left_arm": "#F4C8A8",
+    "right_arm": "#F4C8A8",
+    "left_leg": "#F4C8A8",
+    "right_leg": "#F4C8A8"
+  },
+  "face": {
+    "style": "bright wide eyes, excited open expression (happy/shocked packs), blush follow -- soft face paint",
+    "expression_pack_files": [
+      "limb_head.png (neutral)",
+      "limb_head_blink.png",
+      "limb_head_happy.png",
+      "limb_head_smirk.png",
+      "limb_head_angry.png",
+      "limb_head_shocked.png",
+      "limb_head_sad.png",
+      "limb_head_talking_a.png",
+      "limb_head_talking_o.png"
+    ]
+  },
+  "hair_accessory": {
+    "engine_hair_style": "high_ponytail",
+    "engine_hair_color": "#171820",
+    "r6_catalog_ids_cached": [
+      10154313766
+    ],
+    "note": "R15 hair is a sculpted engine mesh (r15_hair_styles.py); the listed IDs are the R6 source accessories only -- do not use them as R15 catalog slots"
+  },
+  "accessories_by_slot": {
+    "hair": "high_ponytail sculpted hair, black #171820, hair tie implied by ponytail base (no separate tie mesh)",
+    "face": "none",
+    "neck": "navy bow (3D neckwear)",
+    "shoulder": "none",
+    "front": "none",
+    "back": "none",
+    "waist": "TODO waist: cardigan tied at waist (no waist accessory built; skirt shell only)"
+  },
+  "clothing": {
+    "description": "J High uniform: white blouse, navy bow, navy pleated skirt, black knee socks (painted), black shoes; cardigan at waist = TODO above",
+    "engine_equivalent": "3D garment shells (r15_clothes.py outfit_spec) + painted body textures; no layered-clothing catalog slots in this engine"
+  },
+  "shoes": "#1C1C22",
+  "marks": [
+    {
+      "mark": "blushing",
+      "implementation": "soft face paint / happy expression; no separate blush decal asset"
+    }
+  ],
+  "animation": {
+    "requested_style": "bouncy excited lean-forward (staging note); walk: quick eager steps",
+    "engine_status": "staging/pose note only in this engine -- no per-character idle/walk/run clip asset exists; renderer uses generic locomotion + bounce/moves poses. TODO only if a hero close-up needs a custom retargeted clip."
+  },
+  "voice": {
+    "profile": "light, excited, higher-pitched female voice",
+    "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+  },
+  "personality": "Excitable admirer; says out loud the crush-age line everyone else only thinks.",
+  "canonical_flags": [
+    "Only a one-line Ep-3 walk-on (runs to glimpse handsome Daniel); no canon design -- placeholder OK"
+  ],
+  "conflicts_rule_wins": [
+    "engine hair is a high ponytail, your spec is long wavy with a hair tie -- close enough at cast distance, flagged"
+  ],
+  "todo": [
+    "TODO cardigan tied at waist (waist accessory)",
+    "TODO long wavy hair variant if ponytail reads wrong in close-up"
+  ],
+  "files": {
+    "r6_spec": "avatars_classic/soojin.json",
+    "built_r15": "assets/avatars_r15/soojin_r15/",
+    "face_r6_256": "assets/generated/faces_classic/soojin.png",
+    "face_1024": "assets/generated/faces/soojin.png"
+  }
+}

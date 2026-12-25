@@ -1,0 +1,28 @@
+{
+  "name": "milo",
+  "role": "classmate",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "outfit": {
+    "top": {
+      "style": "tee",
+      "color": "#A855F7"
+    },
+    "bottom": {
+      "style": "shorts",
+      "color": "#374151",
+      "shoes": "#22C55E"
+    }
+  },
+  "face": null,
+  "accessories": [
+    15069727041
+  ]
+}

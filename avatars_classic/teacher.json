@@ -1,0 +1,20 @@
+{
+  "name": "teacher",
+  "role": "teacher",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    14921100234,
+    82104552249669
+  ],
+  "shirt": 126462784559736,
+  "pants": 6432414011
+}

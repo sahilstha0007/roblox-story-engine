@@ -1,0 +1,28 @@
+{
+  "name": "nora",
+  "role": "best friend (girl)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "outfit": {
+    "top": {
+      "style": "hoodie",
+      "color": "#8E5BD9"
+    },
+    "bottom": {
+      "style": "jeans",
+      "color": "#3F5488",
+      "shoes": "#FFFFFF"
+    }
+  },
+  "face": null,
+  "accessories": [
+    10154313766
+  ]
+}

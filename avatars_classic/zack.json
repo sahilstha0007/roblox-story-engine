@@ -1,0 +1,33 @@
+{
+  "name": "zack",
+  "role": "Zack Lee - Lookism",
+  "height": 1.07,
+  "body_colors": {
+    "head": "#E5B089",
+    "torso": "#E5B089",
+    "left_arm": "#E5B089",
+    "right_arm": "#E5B089",
+    "left_leg": "#E5B089",
+    "right_leg": "#E5B089"
+  },
+  "face": "assets/generated/faces_classic/zack.png",
+  "accessories": [
+    78195816190825
+  ],
+  "outfit": {
+    "top": {
+      "style": "jacket",
+      "color": "#F2F0EB",
+      "trim": "#DAD4C8",
+      "inner": "#1A1B20"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#1B1C22",
+      "shoes": "#F2F0EB",
+      "sole": "#C9C9C4"
+    }
+  },
+  "voice": "loud, rough, impulsive young male, mid pitch with a short temper",
+  "_note": "Reference sheet: spiky black hair (Kai hair), white short-sleeve shirt open over a black tee, chest pocket, black trousers, white sneakers. Tall and fit. Rebuild: faces -> lookism_cast_specs.py zack -> lookism_cast_paint.py zack -> lookism_cast_detail.py zack -> lookism_cast_proportions.py zack"
+}

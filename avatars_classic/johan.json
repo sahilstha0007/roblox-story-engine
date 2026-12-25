@@ -1,0 +1,32 @@
+{
+  "name": "johan",
+  "role": "Johan Seong - Lookism",
+  "height": 1.04,
+  "body_colors": {
+    "head": "#F2C4A2",
+    "torso": "#F2C4A2",
+    "left_arm": "#F2C4A2",
+    "right_arm": "#F2C4A2",
+    "left_leg": "#F2C4A2",
+    "right_leg": "#F2C4A2"
+  },
+  "face": "assets/generated/faces_classic/johan.png",
+  "accessories": [
+    139952763739095
+  ],
+  "outfit": {
+    "top": {
+      "style": "sweater",
+      "color": "#F2F0EB",
+      "trim": "#DAD4C8"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#1B1C22",
+      "shoes": "#F2F0EB",
+      "sole": "#C9C9C4"
+    }
+  },
+  "voice": "light, friendly, casual, soft laugh",
+  "_note": "Reference sheet: fluffy pastel pink hair (Remy hair recoloured pink, lifted), white short-sleeve button shirt with two chest pockets, black trousers, white sneakers. Rebuild: faces -> lookism_cast_specs.py johan -> lookism_cast_paint.py johan -> lookism_cast_detail.py johan -> lookism_cast_proportions.py johan"
+}

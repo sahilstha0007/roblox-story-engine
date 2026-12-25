@@ -1,0 +1,32 @@
+{
+  "name": "gun",
+  "role": "Gun Park - Lookism",
+  "height": 1.14,
+  "body_colors": {
+    "head": "#E9B98F",
+    "torso": "#E9B98F",
+    "left_arm": "#E9B98F",
+    "right_arm": "#E9B98F",
+    "left_leg": "#E9B98F",
+    "right_leg": "#E9B98F"
+  },
+  "face": "assets/generated/faces_classic/gun.png",
+  "accessories": [
+    78195816190825
+  ],
+  "outfit": {
+    "top": {
+      "style": "sweater",
+      "color": "#16171C",
+      "trim": "#0C0D10"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#121318",
+      "shoes": "#F2F0EB",
+      "sole": "#C9C9C4"
+    }
+  },
+  "voice": "very deep, slow and controlled, quiet menace",
+  "_note": "Reference sheet: spiky black hair (Kai hair), black fitted short-sleeve compression shirt (muscle shading painted), black trousers, white sneakers. Very broad shoulders. Rebuild: faces -> lookism_cast_specs.py gun -> lookism_cast_paint.py gun -> lookism_cast_detail.py gun -> lookism_cast_proportions.py gun"
+}

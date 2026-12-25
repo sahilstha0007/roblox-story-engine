@@ -1,0 +1,33 @@
+{
+  "name": "daniel",
+  "role": "Daniel Park (original body) - Lookism",
+  "height": 0.92,
+  "body_colors": {
+    "head": "#E8B58C",
+    "torso": "#E8B58C",
+    "left_arm": "#E8B58C",
+    "right_arm": "#E8B58C",
+    "left_leg": "#E8B58C",
+    "right_leg": "#E8B58C"
+  },
+  "face": "assets/generated/faces_classic/daniel.png",
+  "accessories": [
+    139952763739095,
+    82104552249669
+  ],
+  "outfit": {
+    "top": {
+      "style": "sweater",
+      "color": "#F2F0EB",
+      "trim": "#DAD4C8"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#1B1C22",
+      "shoes": "#F2F0EB",
+      "sole": "#C9C9C4"
+    }
+  },
+  "voice": "soft, slightly high, hesitant, stammers when nervous",
+  "_note": "Reference sheet: messy black fringe (Remy hair, lifted), round glasses, white short-sleeve button shirt with chest pocket, black trousers, white sneakers. Shortest of the boys. Rebuild: faces -> lookism_cast_specs.py daniel -> lookism_cast_paint.py daniel -> lookism_cast_detail.py daniel -> lookism_cast_proportions.py daniel"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "logan_r15",
+  "rig_type": "R15",
+  "gender": "male",
+  "preset": "heavy_bulky",
+  "jaw_style": "square",
+  "hair_style": "logan_pomp",
+  "total_height": 5.5123,
+  "eye_height": 4.924,
+  "hip_height": 2.3544,
+  "foot_min_z": 0.0,
+  "root_offset_z": 2.35441,
+  "expressions": [
+    "neutral",
+    "blink",
+    "happy",
+    "smirk",
+    "angry",
+    "shocked",
+    "sad",
+    "talking_a",
+    "talking_o"
+  ],
+  "joints": [
+    "LowerTorso",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot"
+  ]
+}

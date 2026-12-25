@@ -1,0 +1,129 @@
+{
+  "id": "hyeji",
+  "engine_name": "hyeji_r15",
+  "display_name": "Hyeji (Choi)",
+  "rig": "R15",
+  "age": 17,
+  "age_note": "teen bully (Ep 1); appearance TBA on wiki -- placeholder design",
+  "role_r6": "Hyeji - Lookism (bully girl)",
+  "engine_build": {
+    "height_r15": 0.93,
+    "height_r6_classic": 0.96,
+    "preset": "slim",
+    "gender_cast": "female",
+    "mesh_factors": {
+      "width": 1.0,
+      "depth": 1.0,
+      "head_scale": 1.0,
+      "shoulder": 1.0,
+      "waist": 1.0,
+      "hip_scale": 0.97,
+      "thigh_scale": 0.97,
+      "arm_bulk": 0.98,
+      "leg_bulk": 1.0,
+      "belly": 0.0,
+      "jaw_style": "soft_fem"
+    },
+    "skin": "#F5CBA9",
+    "shoes": "#1C1C22",
+    "hair_style": "hime_cut",
+    "hair_color": "#22191B",
+    "outfit_spec": {
+      "collar": true,
+      "neckwear": "tie",
+      "neckwear_color": "#9B1D2C",
+      "skirt": true,
+      "skirt_color": "#2A3248",
+      "shoes_3d": true
+    },
+    "note": "height/preset/mesh factors are the town-engine convention (1.0 = kid); they are NOT Roblox HeightScale values"
+  },
+  "requested_roblox_scales_studio_only": {
+    "HeightScale": 0.84,
+    "WidthScale": 0.85,
+    "HeadScale": 1.0,
+    "BodyTypeScale": 0.2,
+    "ProportionScale": 0.5,
+    "_source": "proposed_from_build (user gave Height only)"
+  },
+  "roblox_game_settings_unlock_for_this_character": [
+    "HeightScale min must unlock below 0.90 (this character: 0.84)",
+    "WidthScale outside default 0.90-1.05 (this character: 0.85)"
+  ],
+  "body_colors": {
+    "head": "#F5CBA9",
+    "torso": "#F5CBA9",
+    "left_arm": "#F5CBA9",
+    "right_arm": "#F5CBA9",
+    "left_leg": "#F5CBA9",
+    "right_leg": "#F5CBA9"
+  },
+  "face": {
+    "style": "cold smirk (smirk expression), narrow sharp eyes, angled brows",
+    "expression_pack_files": [
+      "limb_head.png (neutral)",
+      "limb_head_blink.png",
+      "limb_head_happy.png",
+      "limb_head_smirk.png",
+      "limb_head_angry.png",
+      "limb_head_shocked.png",
+      "limb_head_sad.png",
+      "limb_head_talking_a.png",
+      "limb_head_talking_o.png"
+    ]
+  },
+  "hair_accessory": {
+    "engine_hair_style": "hime_cut",
+    "engine_hair_color": "#22191B",
+    "r6_catalog_ids_cached": [
+      10154313766
+    ],
+    "note": "R15 hair is a sculpted engine mesh (r15_hair_styles.py); the listed IDs are the R6 source accessories only -- do not use them as R15 catalog slots"
+  },
+  "accessories_by_slot": {
+    "hair": "hime_cut sculpted hair, black #22191B (your light-brown dyed ends NOT built -- single-colour hair)",
+    "face": "small earrings: TODO face/ear accessory, none built",
+    "neck": "red necktie (3D neckwear)",
+    "shoulder": "none",
+    "front": "none",
+    "back": "none",
+    "waist": "pleated skirt shell; ribbon loose (neckwear)"
+  },
+  "clothing": {
+    "description": "altered J High uniform: white shirt + navy sweater vest paint, red tie, navy pleated skirt, black knee socks, black shoes -- short skirt is the 3D skirt shell length",
+    "engine_equivalent": "3D garment shells (r15_clothes.py outfit_spec) + painted body textures; no layered-clothing catalog slots in this engine"
+  },
+  "shoes": "#1C1C22",
+  "marks": [
+    {
+      "mark": "dyed hair ends",
+      "implementation": "TODO_NOT_BUILT -- needs two-tone hair paint/mesh split"
+    }
+  ],
+  "animation": {
+    "requested_style": "arms crossed, still, head tilt (user spec -- staging pose, no crossed-arms clip asset); walk: slow deliberate",
+    "engine_status": "staging/pose note only in this engine -- no per-character idle/walk/run clip asset exists; renderer uses generic locomotion + bounce/moves poses. TODO only if a hero close-up needs a custom retargeted clip."
+  },
+  "voice": {
+    "profile": "sharp, sarcastic, mid-high female voice",
+    "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+  },
+  "personality": "Cold and status-conscious; cruelty dressed up as superiority.",
+  "canonical_flags": [
+    "Wiki lists Hyeji only as Daniel's Ep-1 old bully; appearance TBA -- your design is a placeholder, flagged as such"
+  ],
+  "conflicts_rule_wins": [
+    "HeightScale 0.84 taken from sheets table; engine R15 height 0.93"
+  ],
+  "todo": [
+    "TODO two-tone dyed-ends hair",
+    "TODO small earrings accessory",
+    "TODO crossed-arms hero pose if close-up needs it"
+  ],
+  "files": {
+    "r6_spec": "avatars_classic/hyeji.json",
+    "built_r15": "assets/avatars_r15/hyeji_r15/",
+    "face_r6_256": "assets/generated/faces_classic/hyeji.png",
+    "face_1024": "assets/generated/faces/hyeji.png"
+  }
+}

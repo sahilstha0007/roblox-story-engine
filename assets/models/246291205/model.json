@@ -1,0 +1,18 @@
+{
+ "id": 246291205,
+ "name": "Trophy",
+ "size_studs": [
+  1.6374731661801007,
+  1.0000002873431129,
+  2.267495022426136
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 0,
+  "wedges": 0,
+  "meshes": 0,
+  "unions": 1,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

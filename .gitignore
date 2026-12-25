@@ -1,0 +1,27 @@
+# your private stuff
+keys.env
+settings.json
+# made while rendering
+__pycache__/
+bounce/clips/*/
+!bounce/clips/.keep
+bounce/out/
+cast_lineup.png
+*.log
+
+# your own recording notes
+FILMING_NOTES.md
+# your voice dataset / reference recordings (personal biometric data - never commit)
+voice_dataset/
+my-voice-ref.wav
+
+# Generated outputs (do not commit)
+bounce/clips/*/frames/
+bounce/clips/*/cache/
+bounce/out/reports/_bench/
+assets/cache/
+*.pyc
+__pycache__/
+.venv/
+out/
+.venv

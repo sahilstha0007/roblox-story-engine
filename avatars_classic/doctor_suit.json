@@ -1,0 +1,19 @@
+{
+  "name": "doctor_suit",
+  "role": "the doctor in a space suit",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    1081366
+  ],
+  "shirt": 78137308455871,
+  "pants": 1705678739
+}

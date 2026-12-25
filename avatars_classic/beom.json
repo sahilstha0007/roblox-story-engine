@@ -1,0 +1,35 @@
+{
+  "name": "beom",
+  "role": "Beom Kim - Lookism (music student)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#F0C29F",
+    "torso": "#F0C29F",
+    "left_arm": "#F0C29F",
+    "right_arm": "#F0C29F",
+    "left_leg": "#F0C29F",
+    "right_leg": "#F0C29F"
+  },
+  "face": "assets/generated/faces_classic/beom.png",
+  "accessories": [
+    139952763739095,
+    82104552249669
+  ],
+  "outfit": {
+    "top": {
+      "style": "shirt_tie",
+      "color": "#F4F2EE",
+      "trim": "#D8D3C8",
+      "inner": "#F4F2EE",
+      "tie": "#15161B"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#1B1C22",
+      "shoes": "#F2F0EB",
+      "sole": "#C9C9C4"
+    }
+  },
+  "voice": "soft, calm, mid-low male voice",
+  "_note": "Reference sheet: messy black fringe (Remy hair, lifted) with round glasses, white short-sleeve shirt with black tie and chest pocket, black trousers, white sneakers. Rebuild: faces -> lookism_cast_specs.py beom -> lookism_cast_paint.py beom -> lookism_cast_detail.py beom -> lookism_cast_proportions.py beom"
+}

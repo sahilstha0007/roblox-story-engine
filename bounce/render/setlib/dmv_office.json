@@ -1,0 +1,9 @@
+{
+  "use": "dmv waiting room, government office queue, ticket counter, waiting chairs, bureaucratic office interior",
+  "look": "room",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [-12, -8, 12, 6],
+  "lanes": [],
+  "spots": []
+}

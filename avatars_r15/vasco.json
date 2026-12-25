@@ -1,0 +1,139 @@
+{
+  "id": "vasco",
+  "engine_name": "vasco_r15",
+  "display_name": "Vasco (Lee Eun-tae / Euntae Lee)",
+  "rig": "R15",
+  "age": 18,
+  "age_note": "teen fighter who looks older; exact age not published -- story age",
+  "role_r6": "Vasco (Lee Eun-tae) - Lookism",
+  "engine_build": {
+    "height_r15": 1.1,
+    "height_r6_classic": 1.12,
+    "preset": "muscular_tall",
+    "gender_cast": "male",
+    "mesh_factors": {
+      "width": 1.2,
+      "depth": 1.07,
+      "head_scale": 1.02,
+      "shoulder": 1.26,
+      "waist": 0.9,
+      "hip_scale": 0.86,
+      "thigh_scale": 0.9,
+      "arm_bulk": 1.22,
+      "leg_bulk": 1.02,
+      "belly": 0.0,
+      "jaw_style": "square"
+    },
+    "skin": "#D9A074",
+    "shoes": "#1A1A1E",
+    "hair_style": "pompadour_tall",
+    "hair_color": "#19171B",
+    "outfit_spec": {
+      "top_style": "bomber",
+      "jacket_color": "#282C38",
+      "collar": false,
+      "long_sleeves": true,
+      "rolled_sleeves": true,
+      "shoes_3d": true
+    },
+    "note": "height/preset/mesh factors are the town-engine convention (1.0 = kid); they are NOT Roblox HeightScale values"
+  },
+  "requested_roblox_scales_studio_only": {
+    "HeightScale": 1.02,
+    "WidthScale": 1.0,
+    "HeadScale": 0.95,
+    "BodyTypeScale": 0.9,
+    "ProportionScale": 0.9,
+    "_source": "user_spec"
+  },
+  "roblox_game_settings_unlock_for_this_character": [
+    "none for this character (all within default 0.90-1.05 / 0-1)"
+  ],
+  "body_colors": {
+    "head": "#D9A074",
+    "torso": "#D9A074",
+    "left_arm": "#D9A074",
+    "right_arm": "#D9A074",
+    "left_leg": "#D9A074",
+    "right_leg": "#D9A074"
+  },
+  "face": {
+    "style": "sharp strong brow, calm confident, beard/goatee painted (canon), narrow dark eyes",
+    "expression_pack_files": [
+      "limb_head.png (neutral)",
+      "limb_head_blink.png",
+      "limb_head_happy.png",
+      "limb_head_smirk.png",
+      "limb_head_angry.png",
+      "limb_head_shocked.png",
+      "limb_head_sad.png",
+      "limb_head_talking_a.png",
+      "limb_head_talking_o.png"
+    ]
+  },
+  "hair_accessory": {
+    "engine_hair_style": "pompadour_tall",
+    "engine_hair_color": "#19171B",
+    "r6_catalog_ids_cached": [
+      78195816190825
+    ],
+    "note": "R15 hair is a sculpted engine mesh (r15_hair_styles.py); the listed IDs are the R6 source accessories only -- do not use them as R15 catalog slots"
+  },
+  "accessories_by_slot": {
+    "hair": "pompadour_tall sculpted hair, black #19171B (your short messy -- see canon flag)",
+    "face": "beard is face paint, not a face accessory",
+    "neck": "none -- open jacket over white tee V",
+    "shoulder": "none",
+    "front": "none",
+    "back": "none",
+    "waist": "TODO waist: Burn Knuckles jumpsuit tied around waist (canon) -- engine uses jacket + painted belt only"
+  },
+  "clothing": {
+    "description": "open dark bomber/jacket shell, fitted dark tee (painted white V at collar), black trousers, heavy dark boots/shoes",
+    "engine_equivalent": "3D garment shells (r15_clothes.py outfit_spec) + painted body textures; no layered-clothing catalog slots in this engine"
+  },
+  "shoes": "#1A1A1E",
+  "marks": [
+    {
+      "mark": "scarred knuckles",
+      "implementation": "painted line on hand texture"
+    },
+    {
+      "mark": "forearm scar / tattoo bands",
+      "implementation": "painted bands + lines on arm texture (hint level)"
+    },
+    {
+      "mark": "scar crossing right eye",
+      "implementation": "painted on face texture -- thin persistent line (viewer-left eye)"
+    },
+    {
+      "mark": "beard + mustache",
+      "implementation": "painted face texture (your clean-shaven spec NOT followed -- canon)"
+    }
+  ],
+  "animation": {
+    "requested_style": "relaxed fighter stance, arms loose (user spec); idle: still, weight even",
+    "engine_status": "staging/pose note only in this engine -- no per-character idle/walk/run clip asset exists; renderer uses generic locomotion + bounce/moves poses. TODO only if a hero close-up needs a custom retargeted clip."
+  },
+  "voice": {
+    "profile": "deep, slow, confident, calm and powerful with a slight growl",
+    "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+  },
+  "personality": "Calm protector; few words, and treats loyalty as a debt he always pays.",
+  "canonical_flags": [
+    "Canon: bushy beard + mustache, jet-black centre-parted hair early, Japanese tattoos both arms + chest, Burn Knuckles jumpsuit tied at waist over white undershirt"
+  ],
+  "conflicts_rule_wins": [
+    "your clean-shaven open leather jacket conflicts with canon beard/tattoos/jumpsuit -- engine follows canon/reference sheet; your knuckle/forearm scars are kept"
+  ],
+  "todo": [
+    "TODO jumpsuit-tied-at-waist waist accessory + fuller chest/arm tattoo paint",
+    "TODO centre-part hair variant"
+  ],
+  "files": {
+    "r6_spec": "avatars_classic/vasco.json",
+    "built_r15": "assets/avatars_r15/vasco_r15/",
+    "face_r6_256": "assets/generated/faces_classic/vasco.png",
+    "face_1024": "assets/generated/faces/vasco.png"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "title": "Manhwa Test Episode",
+    "duration_sec": 10,
+    "fps": 24,
+    "set": "basantapur",
+    "tod": "golden",
+    "look": "day",
+    "style": "manhwa_cel"
+  },
+  "cast": [
+    { "id": "gun", "avatar": "gun_r15", "voice": "gun_r15", "pos": [-2, 0], "yaw": -40 },
+    { "id": "daniel", "avatar": "daniel_new_r15", "voice": "daniel_new_r15", "pos": [2, 0], "yaw": 40 }
+  ],
+  "bgm": "",
+  "beats": [
+    { "t": 0.0, "type": "intro_card", "actor": "gun", "title": "GUN PARK // SHIRO ONI", "dur": 0.75 },
+    { "t": 1.0, "type": "dialogue", "actor": "gun", "text": "This town remembers every punch.", "t_end": 3.0, "face": "smirk" },
+    { "t": 1.0, "type": "camera", "shot": "closeup", "actor": "gun", "t_end": 3.0 },
+    { "t": 3.5, "type": "dialogue", "actor": "daniel", "text": "Then let me make new memories.", "t_end": 5.5, "face": "angry" },
+    { "t": 3.5, "type": "camera", "shot": "closeup", "actor": "daniel", "t_end": 5.5 },
+    { "t": 5.5, "type": "camera", "shot": "two_shot", "a": "gun", "b": "daniel", "t_end": 7.4 },
+    { "t": 6.0, "type": "combat", "move": "clash_exchange", "attacker": "gun", "defender": "daniel", "move_type": "uppercut", "outcome": "hit" },
+    { "t": 7.0, "type": "emote", "actor": "daniel", "kind": "anger", "dur": 0.8 },
+    { "t": 7.4, "type": "camera", "shot": "closeup", "actor": "gun", "t_end": 10.0 }
+  ]
+}

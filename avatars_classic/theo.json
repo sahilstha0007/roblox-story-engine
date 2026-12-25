@@ -1,0 +1,20 @@
+{
+  "name": "theo",
+  "role": "shy kid",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    106533599599015,
+    106851539565182
+  ],
+  "shirt": 5526663942,
+  "pants": 9343030936
+}

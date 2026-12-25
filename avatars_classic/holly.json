@@ -1,0 +1,20 @@
+{
+  "name": "holly",
+  "role": "elf (girl)",
+  "height": 0.85,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    5919566275,
+    16768366082
+  ],
+  "shirt": 109940303119243,
+  "pants": 13923623581
+}

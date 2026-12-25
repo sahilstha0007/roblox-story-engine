@@ -1,0 +1,19 @@
+{
+  "name": "kai",
+  "role": "classmate",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    78195816190825
+  ],
+  "shirt": 2072082108,
+  "pants": 4158128641
+}

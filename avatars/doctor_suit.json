@@ -1,0 +1,30 @@
+{
+  "name": "doctor_suit",
+  "role": "the doctor in a space suit",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "outfit": {
+    "top": {
+      "style": "suit",
+      "color": "#F8FAFC",
+      "inner": "#E5E7EB",
+      "tie": "#9CA3AF"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#F8FAFC",
+      "shoes": "#9CA3AF"
+    }
+  },
+  "face": null,
+  "accessories": [
+    1081366
+  ]
+}

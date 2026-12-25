@@ -1,0 +1,10 @@
+{
+  "use": "Concrete rooftop at sunset: chain-link fence on parapet, water tower, HVAC units, access hatch, skylights, dramatic orange-pink sky with long shadows",
+  "look": "dusk",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-16, -16, 16, 16],
+  "regions": [[[-200, -200, 200, 200], "concrete"]],
+  "lanes": [[-200, 0.0, 200, 0.0]],
+  "spots": [[-8, 8, 45], [8, -8, -45]]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "logan",
+  "engine_name": "logan_r15",
+  "display_name": "Logan Lee",
+  "rig": "R15",
+  "age": 17,
+  "age_note": "teen bully (Daniel's old school); exact age not published -- story age",
+  "role_r6": "Logan Lee - Lookism",
+  "engine_build": {
+    "height_r15": 1.12,
+    "height_r6_classic": 1.05,
+    "preset": "heavy_bulky",
+    "gender_cast": "male",
+    "mesh_factors": {
+      "width": 1.2,
+      "depth": 1.16,
+      "head_scale": 1.03,
+      "shoulder": 1.16,
+      "waist": 1.04,
+      "hip_scale": 0.92,
+      "thigh_scale": 0.94,
+      "arm_bulk": 1.18,
+      "leg_bulk": 1.08,
+      "belly": 0.14,
+      "jaw_style": "square"
+    },
+    "skin": "#E3AE84",
+    "shoes": "#F2F0EB",
+    "hair_style": "logan_pomp",
+    "hair_color": "#D4AA52",
+    "outfit_spec": {
+      "top_style": "open_jacket",
+      "jacket_color": "#1C1E26",
+      "collar": true,
+      "long_sleeves": true,
+      "shoes_3d": true
+    },
+    "note": "height/preset/mesh factors are the town-engine convention (1.0 = kid); they are NOT Roblox HeightScale values"
+  },
+  "requested_roblox_scales_studio_only": {
+    "HeightScale": 0.93,
+    "WidthScale": 1.0,
+    "HeadScale": 1.0,
+    "BodyTypeScale": 0.7,
+    "ProportionScale": 0.5,
+    "_source": "user_spec"
+  },
+  "roblox_game_settings_unlock_for_this_character": [
+    "none for this character (all within default 0.90-1.05 / 0-1)"
+  ],
+  "body_colors": {
+    "head": "#E3AE84",
+    "torso": "#E3AE84",
+    "left_arm": "#E3AE84",
+    "right_arm": "#E3AE84",
+    "left_leg": "#E3AE84",
+    "right_leg": "#E3AE84"
+  },
+  "face": {
+    "style": "square jaw, smirking mouth (smirk is his neutral in the expression pack), angled brows",
+    "expression_pack_files": [
+      "limb_head.png (neutral)",
+      "limb_head_blink.png",
+      "limb_head_happy.png",
+      "limb_head_smirk.png",
+      "limb_head_angry.png",
+      "limb_head_shocked.png",
+      "limb_head_sad.png",
+      "limb_head_talking_a.png",
+      "limb_head_talking_o.png"
+    ]
+  },
+  "hair_accessory": {
+    "engine_hair_style": "logan_pomp",
+    "engine_hair_color": "#D4AA52",
+    "r6_catalog_ids_cached": [
+      10376960504
+    ],
+    "note": "R15 hair is a sculpted engine mesh (r15_hair_styles.py); the listed IDs are the R6 source accessories only -- do not use them as R15 catalog slots"
+  },
+  "accessories_by_slot": {
+    "hair": "logan_pomp sculpted hair swept up, golden blonde #D4AA52 (see canon flag)",
+    "face": "none",
+    "neck": "open collar, no tie",
+    "shoulder": "none",
+    "front": "none",
+    "back": "none",
+    "waist": "belt chain -- painted arc on hip in torso texture, not a waist accessory asset"
+  },
+  "clothing": {
+    "description": "untucked white shirt (painted), open dark jacket shell, rolled sleeves not sculpted in R15 (long sleeves) -- below, loose black trousers, belt",
+    "engine_equivalent": "3D garment shells (r15_clothes.py outfit_spec) + painted body textures; no layered-clothing catalog slots in this engine"
+  },
+  "shoes": "#F2F0EB",
+  "marks": [
+    {
+      "mark": "scar through left eyebrow",
+      "implementation": "painted on face texture -- persistent diagonal line (viewer-left brow)"
+    },
+    {
+      "mark": "canon tattoos: carp forearm + Buddha stomach",
+      "implementation": "TODO_NOT_BUILT -- sleeves cover arms; needs rolled/short sleeve variant + torso/arm tattoo paint"
+    }
+  ],
+  "animation": {
+    "requested_style": "slouched, swaggering walk, hands in pockets (pose/staging note); idle: weight-shift swagger",
+    "engine_status": "staging/pose note only in this engine -- no per-character idle/walk/run clip asset exists; renderer uses generic locomotion + bounce/moves poses. TODO only if a hero close-up needs a custom retargeted clip."
+  },
+  "voice": {
+    "profile": "raspy, mocking, mid-low male voice with a lazy sneer",
+    "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+  },
+  "personality": "Cruel for attention; laughs first, backs down only from a bigger threat.",
+  "canonical_flags": [
+    "Wiki: huge/heavysetc build, tattoos carp (arm) + Buddha (stomach), hair swept up -> tied -> slicked back; NO eyebrow scar in canon (your scar is kept as your design, flagged)",
+    "Engine/lightened hair is golden blonde per reference sheet, not dark with light tips"
+  ],
+  "conflicts_rule_wins": [
+    "jax NOT reused for Logan (or Zack): jax is a bundled cast member used by other clips (rule wins). Engine id: logan; Zack engine id: zack (same naming style, no _lee suffix like james/jake)"
+  ],
+  "todo": [
+    "TODO carp/Buddha tattoos if you want canon Logan",
+    "TODO rolled-sleeve variant shell"
+  ],
+  "files": {
+    "r6_spec": "avatars_classic/logan.json",
+    "built_r15": "assets/avatars_r15/logan_r15/",
+    "face_r6_256": "assets/generated/faces_classic/logan.png",
+    "face_1024": "assets/generated/faces/logan.png"
+  }
+}

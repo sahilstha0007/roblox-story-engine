@@ -1,0 +1,10 @@
+{
+  "use": "Lookism urban alleyway at night: wet reflective asphalt/brick alley, glowing neon signs, vending machine, chain-link fence, overhead power lines",
+  "look": "night",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-20, -4, 20, 4],
+  "regions": [[[-200, -40, 200, 40], "concrete"]],
+  "lanes": [[-30, 0.0, 30, 0.0]],
+  "spots": [[-10, 0, 90], [10, 0, -90]]
+}

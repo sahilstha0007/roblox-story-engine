@@ -1,0 +1,10 @@
+{
+  "use": "outside the maze at sunrise, by the tiny door in its outer wall, with a small pizza shop right beside it (look dusk = sunrise)",
+  "look": "dusk",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [-10, -6, 22, 14],
+  "regions": [[[-3, -8, 3, 140], "grass"], [[7, 2, 23, 10], "concrete"]],
+  "lanes": [],
+  "spots": []
+}

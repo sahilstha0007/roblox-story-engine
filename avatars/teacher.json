@@ -1,0 +1,30 @@
+{
+  "name": "teacher",
+  "role": "teacher",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "outfit": {
+    "top": {
+      "style": "shirt_tie",
+      "color": "#DCE6F2",
+      "tie": "#B3261E"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#2F3640",
+      "shoes": "#1E1E1E"
+    }
+  },
+  "face": null,
+  "accessories": [
+    14921100234,
+    82104552249669
+  ]
+}

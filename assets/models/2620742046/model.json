@@ -1,0 +1,18 @@
+{
+ "id": 2620742046,
+ "name": "Snowy Pine Tree",
+ "size_studs": [
+  28.928259676946766,
+  28.641301327886893,
+  31.365337745620813
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 125,
+  "wedges": 0,
+  "meshes": 0,
+  "unions": 0,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": 9870718323,
+ "name": "Model",
+ "size_studs": [
+  30.213271670731046,
+  43.57001872062648,
+  27.21357807815401
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 71,
+  "wedges": 10,
+  "meshes": 0,
+  "unions": 0,
+  "skipped": 1,
+  "mesh_fail": 0
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "jake",
+  "role": "Jake Kim - Lookism",
+  "height": 1.04,
+  "body_colors": {
+    "head": "#E3AE85",
+    "torso": "#E3AE85",
+    "left_arm": "#E3AE85",
+    "right_arm": "#E3AE85",
+    "left_leg": "#E3AE85",
+    "right_leg": "#E3AE85"
+  },
+  "face": "assets/generated/faces_classic/jake.png",
+  "accessories": [
+    139952763739095
+  ],
+  "outfit": {
+    "top": {
+      "style": "suit",
+      "color": "#15161C",
+      "trim": "#0C0D11",
+      "inner": "#F6F4EF",
+      "tie": "#101116"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#15161C",
+      "shoes": "#F2F0EB",
+      "sole": "#C9C9C4"
+    }
+  },
+  "voice": "firm, steady, mid-low male voice, calm authority",
+  "_note": "Reference sheet: messy black fringe (Remy hair, lifted), black suit, white shirt, black tie, black trousers, white sneakers. Tall and broad. Rebuild: faces -> lookism_cast_specs.py jake -> lookism_cast_paint.py jake -> lookism_cast_detail.py jake -> lookism_cast_proportions.py jake"
+}

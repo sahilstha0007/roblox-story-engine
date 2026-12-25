@@ -1,0 +1,132 @@
+{
+  "id": "james",
+  "engine_name": "james_r15",
+  "display_name": "James Lee (DG)",
+  "rig": "R15",
+  "age": "~21-22 current / 16-17 First-Gen teen",
+  "age_note": "era-dependent; current-timeline estimate ~21-22, First-Gen teen years ~16-18",
+  "role_r6": "James Lee - Lookism",
+  "engine_build": {
+    "height_r15": 1.05,
+    "height_r6_classic": 1.12,
+    "preset": "model_athletic",
+    "gender_cast": "male",
+    "mesh_factors": {
+      "width": 1.03,
+      "depth": 0.99,
+      "head_scale": 1.02,
+      "shoulder": 1.16,
+      "waist": 0.88,
+      "hip_scale": 0.85,
+      "thigh_scale": 0.88,
+      "arm_bulk": 1.04,
+      "leg_bulk": 0.96,
+      "belly": 0.0,
+      "jaw_style": "v_jaw"
+    },
+    "skin": "#EBC19C",
+    "shoes": "#ECEBE6",
+    "hair_style": "pink_curtain",
+    "hair_color": "#F0A3BC",
+    "outfit_spec": {
+      "top_style": "blazer",
+      "jacket_color": "#ECEBE8",
+      "lapel_color": "#DCDAD4",
+      "turtleneck": true,
+      "shirt_color": "#181920",
+      "long_sleeves": true,
+      "shoes_3d": true
+    },
+    "note": "height/preset/mesh factors are the town-engine convention (1.0 = kid); they are NOT Roblox HeightScale values"
+  },
+  "requested_roblox_scales_studio_only": {
+    "HeightScale": 0.99,
+    "WidthScale": 0.9,
+    "HeadScale": 1.0,
+    "BodyTypeScale": 0.5,
+    "ProportionScale": 0.8,
+    "_source": "user_spec Height/Width/BodyType; Head/Proportion proposed_from_build"
+  },
+  "roblox_game_settings_unlock_for_this_character": [
+    "none for this character (all within default 0.90-1.05 / 0-1)"
+  ],
+  "body_colors": {
+    "head": "#EBC19C",
+    "torso": "#EBC19C",
+    "left_arm": "#EBC19C",
+    "right_arm": "#EBC19C",
+    "left_leg": "#EBC19C",
+    "right_leg": "#EBC19C"
+  },
+  "face": {
+    "style": "cold narrow eyes, composed flat mouth, sharp jaw",
+    "expression_pack_files": [
+      "limb_head.png (neutral)",
+      "limb_head_blink.png",
+      "limb_head_happy.png",
+      "limb_head_smirk.png",
+      "limb_head_angry.png",
+      "limb_head_shocked.png",
+      "limb_head_sad.png",
+      "limb_head_talking_a.png",
+      "limb_head_talking_o.png"
+    ]
+  },
+  "hair_accessory": {
+    "engine_hair_style": "pink_curtain",
+    "engine_hair_color": "#F0A3BC",
+    "r6_catalog_ids_cached": [
+      63690008
+    ],
+    "note": "R15 hair is a sculpted engine mesh (r15_hair_styles.py); the listed IDs are the R6 source accessories only -- do not use them as R15 catalog slots"
+  },
+  "accessories_by_slot": {
+    "hair": "ENGINE (DG era): pink_curtain sculpted hair, pastel pink #F0A3BC side-part. YOUR spec: neat black side-part -- see era conflict",
+    "face": "none (DG often sunglasses -- TODO)",
+    "neck": "black turtleneck under white jacket in engine build; YOUR spec: white shirt + black tie -- era conflict",
+    "shoulder": "none",
+    "front": "none",
+    "back": "none",
+    "waist": "belt painted; hands-in-pockets is a pose, not an asset"
+  },
+  "clothing": {
+    "description": "ENGINE: white/pale jacket shell (#ECEBE8), black turtleneck shirt paint, black trousers, light shoes. YOUR spec: black tailored suit + white shirt + black tie (current James) -- NOT the built variant",
+    "engine_equivalent": "3D garment shells (r15_clothes.py outfit_spec) + painted body textures; no layered-clothing catalog slots in this engine"
+  },
+  "shoes": "#ECEBE6",
+  "marks": [
+    {
+      "mark": "none on face",
+      "implementation": "clean face paint"
+    },
+    {
+      "mark": "forearm tattoo (DG persona)",
+      "implementation": "TODO_NOT_BUILT -- sleeves cover arms"
+    }
+  ],
+  "animation": {
+    "requested_style": "hands in pockets, measured stride (your spec -- staging pose); idle: still, analytical head tilt",
+    "engine_status": "staging/pose note only in this engine -- no per-character idle/walk/run clip asset exists; renderer uses generic locomotion + bounce/moves poses. TODO only if a hero close-up needs a custom retargeted clip."
+  },
+  "voice": {
+    "profile": "smooth, low, measured, calm and analytical",
+    "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+  },
+  "personality": "Analytical and composed; reads people like pieces on a board.",
+  "canonical_flags": [
+    "Three eras: First-Gen teen = curly black hair + crimson streaks + tan blazer + lollipop; DG idol = pastel-pink side-part + light clothes/turtleneck; current = black hair + black suit/tie"
+  ],
+  "conflicts_rule_wins": [
+    "ERA MIX FLAGGED: your black-suit James is current-era canon; the engine build is DG-era (pink hair, white jacket). Both are canon -- pick the era before rebuilding. Johan's pink hair in your spec is actually James/DG's hair (see johan)."
+  ],
+  "todo": [
+    "TODO_DECISION james era: keep DG pink build, or rebuild current black-suit variant (black side-part hair, black blazer shell, white shirt, black tie, black dress shoes)",
+    "TODO sunglasses (DG) / lollipop hand prop (First-Gen teen) if those eras are shot"
+  ],
+  "files": {
+    "r6_spec": "avatars_classic/james.json",
+    "built_r15": "assets/avatars_r15/james_r15/",
+    "face_r6_256": "assets/generated/faces_classic/james.png",
+    "face_1024": "assets/generated/faces/james.png"
+  }
+}

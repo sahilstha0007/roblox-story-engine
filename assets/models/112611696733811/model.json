@@ -1,0 +1,18 @@
+{
+ "id": 112611696733811,
+ "name": "Presents",
+ "size_studs": [
+  14.505014196038246,
+  4.122198015451431,
+  6.879495948553085
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 63,
+  "wedges": 0,
+  "meshes": 0,
+  "unions": 0,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

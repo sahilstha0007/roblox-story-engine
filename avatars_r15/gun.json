@@ -1,0 +1,135 @@
+{
+  "id": "gun",
+  "engine_name": "gun_r15",
+  "display_name": "Gun Park",
+  "rig": "R15",
+  "age": "~28 (unverified)",
+  "age_note": "adult enforcer; wiki gives no exact DOB in the sheet research -- approximate only",
+  "role_r6": "Gun Park - Lookism",
+  "engine_build": {
+    "height_r15": 1.08,
+    "height_r6_classic": 1.14,
+    "preset": "muscular_tall",
+    "gender_cast": "male",
+    "mesh_factors": {
+      "width": 1.18,
+      "depth": 1.07,
+      "head_scale": 1.02,
+      "shoulder": 1.26,
+      "waist": 0.9,
+      "hip_scale": 0.86,
+      "thigh_scale": 0.9,
+      "arm_bulk": 1.16,
+      "leg_bulk": 1.02,
+      "belly": 0.0,
+      "jaw_style": "square"
+    },
+    "skin": "#E9B98F",
+    "shoes": "#15161B",
+    "hair_style": "slick_back",
+    "hair_color": "#14151A",
+    "outfit_spec": {
+      "top_style": "blazer",
+      "jacket_color": "#262A38",
+      "collar": false,
+      "long_sleeves": true,
+      "shoes_3d": true
+    },
+    "note": "height/preset/mesh factors are the town-engine convention (1.0 = kid); they are NOT Roblox HeightScale values"
+  },
+  "requested_roblox_scales_studio_only": {
+    "HeightScale": 1.02,
+    "WidthScale": 1.0,
+    "HeadScale": 0.95,
+    "BodyTypeScale": 0.9,
+    "ProportionScale": 0.9,
+    "_source": "user_spec Height/Width/BodyType; Head/Proportion proposed_from_build"
+  },
+  "roblox_game_settings_unlock_for_this_character": [
+    "none for this character (all within default 0.90-1.05 / 0-1)"
+  ],
+  "body_colors": {
+    "head": "#E9B98F",
+    "torso": "#E9B98F",
+    "left_arm": "#E9B98F",
+    "right_arm": "#E9B98F",
+    "left_leg": "#E9B98F",
+    "right_leg": "#E9B98F"
+  },
+  "face": {
+    "style": "severe narrow eyes, strong jaw, angled brows, calm flat mouth; black sclera is a later/canon detail NOT in the face paint",
+    "expression_pack_files": [
+      "limb_head.png (neutral)",
+      "limb_head_blink.png",
+      "limb_head_happy.png",
+      "limb_head_smirk.png",
+      "limb_head_angry.png",
+      "limb_head_shocked.png",
+      "limb_head_sad.png",
+      "limb_head_talking_a.png",
+      "limb_head_talking_o.png"
+    ]
+  },
+  "hair_accessory": {
+    "engine_hair_style": "slick_back",
+    "engine_hair_color": "#14151A",
+    "r6_catalog_ids_cached": [
+      78195816190825
+    ],
+    "note": "R15 hair is a sculpted engine mesh (r15_hair_styles.py); the listed IDs are the R6 source accessories only -- do not use them as R15 catalog slots"
+  },
+  "accessories_by_slot": {
+    "hair": "slick_back sculpted hair, black #14151A, combed straight back",
+    "face": "TODO face: black glasses/sunglasses (canon) -- none built; brow scar is face paint, not an accessory",
+    "neck": "open shirt collar (no tie)",
+    "shoulder": "none",
+    "front": "none",
+    "back": "faint back scars: TODO_NOT_BUILT (back never in lineup; would need back texture paint)",
+    "waist": "belt painted (silver buckle)"
+  },
+  "clothing": {
+    "description": "open black suit jacket/blazer shell over white dress shirt, black trousers, black dress shoes; bare chest/abs in your spec is NOT built -- chest is shirt + skin V peek",
+    "engine_equivalent": "3D garment shells (r15_clothes.py outfit_spec) + painted body textures; no layered-clothing catalog slots in this engine"
+  },
+  "shoes": "#15161B",
+  "marks": [
+    {
+      "mark": "diagonal scar through left brow",
+      "implementation": "painted on face texture -- persistent line (viewer-right)"
+    },
+    {
+      "mark": "cross scar (left pec) + horizontal chest scar",
+      "implementation": "painted faintly inside the exposed skin V on torso texture; scars under shirt/shell are hidden (engine limit)"
+    },
+    {
+      "mark": "full-sleeve arm tattoos (roses/tiger/eye/lettering)",
+      "implementation": "TODO_NOT_BUILT -- blazer sleeves are solid charcoal paint"
+    }
+  ],
+  "animation": {
+    "requested_style": "still, minimal movement, slow head turn (staging note); walk: measured, economical",
+    "engine_status": "staging/pose note only in this engine -- no per-character idle/walk/run clip asset exists; renderer uses generic locomotion + bounce/moves poses. TODO only if a hero close-up needs a custom retargeted clip."
+  },
+  "voice": {
+    "profile": "very deep, slow and controlled, quiet menace",
+    "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+  },
+  "personality": "Quiet menace; polite surface, violence treated as business.",
+  "canonical_flags": [
+    "Canon: glasses/sunglasses often worn, brow scar, chest/back scars, full-sleeve tattoos, lean-muscular; not shirtless by default"
+  ],
+  "conflicts_rule_wins": [
+    "your bare-chest/abs open jacket conflicts with canon suited look + engine clothing shells -- engine follows canon/reference"
+  ],
+  "todo": [
+    "TODO sunglasses face accessory",
+    "TODO short-sleeve/rolled variant to show sleeve tattoos + more chest",
+    "TODO back-scar texture if you shoot turnarounds"
+  ],
+  "files": {
+    "r6_spec": "avatars_classic/gun.json",
+    "built_r15": "assets/avatars_r15/gun_r15/",
+    "face_r6_256": "assets/generated/faces_classic/gun.png",
+    "face_1024": "assets/generated/faces/gun.png"
+  }
+}

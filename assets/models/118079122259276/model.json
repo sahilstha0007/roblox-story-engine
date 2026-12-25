@@ -1,0 +1,18 @@
+{
+ "id": 118079122259276,
+ "name": "Playground",
+ "size_studs": [
+  104.0933683856656,
+  86.71190276366542,
+  24.03236671229388
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 204,
+  "wedges": 91,
+  "meshes": 0,
+  "unions": 30,
+  "skipped": 65,
+  "mesh_fail": 23
+ }
+}

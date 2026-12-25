@@ -1,0 +1,543 @@
+{
+ "source": "Measured from the 20 most-viewed Roblox-look 'In this town' story shorts (18M-36M views each). 17 measured every frame at 60 fps (about 131k frames, 1,448 real shots of 0.3 s or longer); 8 checked by eye (846 shots). Numbers only: no story, characters or footage from those videos.",
+ "edit": {
+  "shot_len_s": {
+   "p10": 0.65,
+   "p25": 0.97,
+   "median": 1.4,
+   "p75": 1.88,
+   "p90": 2.4
+  },
+  "cuts_per_min": 40,
+  "cut_on_narration_words": true,
+  "hook": {
+   "frame0": "mid-whip, roll -14..-32 deg, blurred, settles in 3-5 frames",
+   "first_caption_frame": 0,
+   "words_per_s": 4.0,
+   "first_hard_cut_s": [
+    1.5,
+    2.0
+   ]
+  }
+ },
+ "camera": {
+  "static_share": 0.0,
+  "ends_below_2pct_w_per_s": 0.01,
+  "push_in_share": 0.8,
+  "pull_out_share": 0.12,
+  "flat_zoom_share": 0.09,
+  "push_pct_per_shot": {
+   "p10": 6.5,
+   "p25": 10.6,
+   "median": 16.6,
+   "p75": 24.9,
+   "p90": 42.6
+  },
+  "push_rate_pct_per_s": {
+   "p25": 8.0,
+   "median": 12.7,
+   "p75": 21.0
+  },
+  "crash_push_share_of_pushes": 0.11,
+  "crash_push_range_pct": [
+   40,
+   290
+  ],
+  "pull_pct_median": -12.0,
+  "speed_thirds_pct_w_per_s": [
+   10.9,
+   11.4,
+   10.6
+  ],
+  "interpolation": "LINEAR",
+  "easing": "none (except fast-start punch-ins that settle)",
+  "roll": {
+   "share_ge2deg": 0.37,
+   "share_ge3deg": 0.28,
+   "share_ge8deg": 0.1,
+   "median_deg_when_rolling": 4.6,
+   "rate_deg_per_s": {
+    "p25": 2.1,
+    "median": 3.3,
+    "p75": 6.3
+   },
+   "cw_ccw_split": [
+    0.49,
+    0.51
+   ]
+  },
+  "tilt": {
+   "share_ge4pct": 0.36,
+   "median_pct_w": 8.5,
+   "up_share": 0.64
+  },
+  "pan": {
+   "share_ge4pct": 0.29,
+   "median_pct_w": 11.3
+  },
+  "whip_share": 0.086,
+  "shake": "impacts/action/climax only (~15-25% of shots by eye)",
+  "eye_move_share": {
+   "push/dolly-in": 0.69,
+   "dutch_roll": 0.22,
+   "tilt": 0.18,
+   "shake": 0.18,
+   "pan": 0.1,
+   "lead/side-track/follow": 0.1,
+   "near_static_holds": 0.09,
+   "whip": 0.07,
+   "pull_out": 0.06,
+   "truck": 0.06,
+   "crane": 0.04,
+   "pov": 0.02,
+   "orbit": 0.02,
+   "fov_zoom": 0.0
+  },
+  "shot_size_share": {
+   "MS": 0.25,
+   "WS": 0.15,
+   "CU": 0.1,
+   "FS": 0.09,
+   "MCU": 0.08,
+   "INSERT": 0.1,
+   "ECU": 0.03,
+   "EWS": 0.02
+  },
+  "angle_share": {
+   "eye": 0.58,
+   "low": 0.17,
+   "high": 0.11,
+   "slightly_high": 0.03,
+   "overhead": 0.02
+  },
+  "height_share": {
+   "eye": 0.36,
+   "waist": 0.19,
+   "chest": 0.16,
+   "high": 0.12,
+   "ground": 0.05,
+   "knee": 0.05
+  },
+  "lens_share": {
+   "normal": 0.77,
+   "wide": 0.21,
+   "ultra_wide": 0.01,
+   "tele": 0.0
+  },
+  "dof_share": {
+   "none": 0.82,
+   "light": 0.15
+  },
+  "blender": {
+   "fov_vertical_deg": {
+    "default": 70,
+    "wide": [
+     80,
+     90
+    ],
+    "face_cu": [
+     45,
+     55
+    ]
+   },
+   "keys_per_shot": 2,
+   "dolly_rule": "end_dist = start_dist / (1 + push)"
+  }
+ },
+ "look": {
+  "families": [
+   {
+    "name": "day_warm",
+    "screen_share": 0.66,
+    "luma": 0.421,
+    "contrast": 0.225,
+    "sat": 0.539,
+    "black_pt": 0.038,
+    "white_pt": 0.855,
+    "shadow_warm": 0.061,
+    "high_warm": 0.163
+   },
+   {
+    "name": "night_cool",
+    "screen_share": 0.34,
+    "luma": 0.189,
+    "contrast": 0.156,
+    "sat": 0.694,
+    "black_pt": 0.01,
+    "white_pt": 0.619,
+    "shadow_warm": -0.025,
+    "high_warm": -0.094,
+    "hue_deg": 234
+   }
+  ],
+  "overall": {
+   "luma": {
+    "p10": 0.11626051063069712,
+    "median": 0.35557937514976956,
+    "p90": 0.5635719486491548
+   },
+   "contrast": {
+    "p10": 0.1223320140342003,
+    "median": 0.20158306615048155,
+    "p90": 0.2741810676666583
+   },
+   "black_point_p1": 0.0024829286313699152,
+   "white_point_p99": 0.814769139984117,
+   "saturation": {
+    "p10": 0.3484582200235688,
+    "median": 0.5933892167364905,
+    "p90": 0.8041210999178542
+   },
+   "shadow_warm": 0.00043847220291935317,
+   "high_warm": 0.09049016370931093,
+   "vignette": 0.9133643162124889,
+   "sharpness": 222.5624498369242
+  }
+ },
+ "characters": {
+  "rig": "classic R6 only",
+  "faces": "custom 2D decals, thick black lines, swapped every 1-2 shots and on key words (no lip-sync)",
+  "clothing": "layered 3D with fabric textures",
+  "hair": "mesh hair accessories"
+ },
+ "movement": {
+  "sustained_walk_run_share": 0.38,
+  "burst_share": 0.44,
+  "still_share": 0.18,
+  "walk_frames_per_step_60fps": [
+   16,
+   18
+  ],
+  "run_frames_per_step_60fps": [
+   7,
+   12
+  ],
+  "walker_speed_pct_w_per_s": [
+   32,
+   52
+  ]
+ },
+ "captions": {
+  "words": 1,
+  "case": "lowercase as spoken",
+  "font": "Open Sans ExtraBold (alt Nunito Black / Montserrat ExtraBold)",
+  "fill": "#FFFFFF",
+  "outline_px_at_1080w": [
+   6,
+   8
+  ],
+  "shadow": "soft dark drop shadow 6-10 px down",
+  "ascender_to_baseline_pct_h": 3.5,
+  "x_height_pct_h": 2.6,
+  "baseline_y_pct_h": 69.5,
+  "center_y_pct_h": 68,
+  "animation": "none",
+  "words_per_s": [
+   3.5,
+   4.3
+  ]
+ },
+ "never": [
+  "static locked-off shot",
+  "eased camera moves",
+  "DOF blur",
+  "slow-mo/speed ramp/freeze",
+  "dissolves or black fades",
+  "multi-word/coloured captions",
+  "emoji",
+  "UI overlays",
+  "R15/realistic humans",
+  "clipped highlights"
+ ],
+ "per_video": [
+  {
+   "name": "ref-01",
+   "seconds": 112.27,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 73,
+   "avg_shot": 1.538,
+   "median_shot": 1.567,
+   "cuts_per_10s": 6.41,
+   "cuts_first_3s": 1,
+   "flash_frames": 0,
+   "luma": 0.389,
+   "sat": 0.525,
+   "walk_share": 0.537,
+   "moving_share": 0.898,
+   "static_share": 0.0
+  },
+  {
+   "name": "ref-02",
+   "seconds": 174.22,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 98,
+   "avg_shot": 1.778,
+   "median_shot": 1.583,
+   "cuts_per_10s": 5.57,
+   "cuts_first_3s": 1,
+   "flash_frames": 1,
+   "luma": 0.22,
+   "sat": 0.689,
+   "walk_share": 0.425,
+   "moving_share": 0.846,
+   "static_share": 0.0
+  },
+  {
+   "name": "ref-03",
+   "seconds": 149.47,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 102,
+   "avg_shot": 1.465,
+   "median_shot": 1.417,
+   "cuts_per_10s": 6.76,
+   "cuts_first_3s": 1,
+   "flash_frames": 0,
+   "luma": 0.272,
+   "sat": 0.711,
+   "walk_share": 0.424,
+   "moving_share": 0.804,
+   "static_share": 0.0
+  },
+  {
+   "name": "ref-04",
+   "seconds": 156.95,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 111,
+   "avg_shot": 1.414,
+   "median_shot": 1.483,
+   "cuts_per_10s": 7.01,
+   "cuts_first_3s": 4,
+   "flash_frames": 0,
+   "luma": 0.346,
+   "sat": 0.615,
+   "walk_share": 0.468,
+   "moving_share": 0.85,
+   "static_share": 0.001
+  },
+  {
+   "name": "ref-05",
+   "seconds": 162.28,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 109,
+   "avg_shot": 1.489,
+   "median_shot": 1.417,
+   "cuts_per_10s": 6.66,
+   "cuts_first_3s": 1,
+   "flash_frames": 2,
+   "luma": 0.123,
+   "sat": 0.675,
+   "walk_share": 0.401,
+   "moving_share": 0.822,
+   "static_share": 0.001
+  },
+  {
+   "name": "ref-06",
+   "seconds": 156.77,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 102,
+   "avg_shot": 1.537,
+   "median_shot": 1.475,
+   "cuts_per_10s": 6.44,
+   "cuts_first_3s": 1,
+   "flash_frames": 0,
+   "luma": 0.457,
+   "sat": 0.61,
+   "walk_share": 0.434,
+   "moving_share": 0.741,
+   "static_share": 0.0
+  },
+  {
+   "name": "ref-07",
+   "seconds": 135.97,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 150,
+   "avg_shot": 0.906,
+   "median_shot": 0.883,
+   "cuts_per_10s": 10.96,
+   "cuts_first_3s": 2,
+   "flash_frames": 4,
+   "luma": 0.316,
+   "sat": 0.584,
+   "walk_share": 0.241,
+   "moving_share": 0.783,
+   "static_share": 0.004
+  },
+  {
+   "name": "ref-08",
+   "seconds": 130.2,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 90,
+   "avg_shot": 1.447,
+   "median_shot": 1.475,
+   "cuts_per_10s": 6.84,
+   "cuts_first_3s": 2,
+   "flash_frames": 0,
+   "luma": 0.253,
+   "sat": 0.619,
+   "walk_share": 0.399,
+   "moving_share": 0.851,
+   "static_share": 0.001
+  },
+  {
+   "name": "ref-09",
+   "seconds": 137.6,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 121,
+   "avg_shot": 1.137,
+   "median_shot": 1.15,
+   "cuts_per_10s": 8.72,
+   "cuts_first_3s": 2,
+   "flash_frames": 0,
+   "luma": 0.452,
+   "sat": 0.475,
+   "walk_share": 0.47,
+   "moving_share": 0.907,
+   "static_share": 0.0
+  },
+  {
+   "name": "ref-10",
+   "seconds": 124.38,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 147,
+   "avg_shot": 0.846,
+   "median_shot": 0.8,
+   "cuts_per_10s": 11.74,
+   "cuts_first_3s": 1,
+   "flash_frames": 3,
+   "luma": 0.416,
+   "sat": 0.58,
+   "walk_share": 0.315,
+   "moving_share": 0.653,
+   "static_share": 0.002
+  },
+  {
+   "name": "ref-11",
+   "seconds": 138.07,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 72,
+   "avg_shot": 1.918,
+   "median_shot": 1.716,
+   "cuts_per_10s": 5.14,
+   "cuts_first_3s": 0,
+   "flash_frames": 0,
+   "luma": 0.409,
+   "sat": 0.607,
+   "walk_share": 0.21,
+   "moving_share": 0.814,
+   "static_share": 0.0
+  },
+  {
+   "name": "ref-12",
+   "seconds": 149.8,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 120,
+   "avg_shot": 1.248,
+   "median_shot": 1.25,
+   "cuts_per_10s": 7.94,
+   "cuts_first_3s": 2,
+   "flash_frames": 0,
+   "luma": 0.438,
+   "sat": 0.565,
+   "walk_share": 0.382,
+   "moving_share": 0.817,
+   "static_share": 0.0
+  },
+  {
+   "name": "ref-13",
+   "seconds": 131.07,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 100,
+   "avg_shot": 1.311,
+   "median_shot": 1.292,
+   "cuts_per_10s": 7.55,
+   "cuts_first_3s": 1,
+   "flash_frames": 0,
+   "luma": 0.375,
+   "sat": 0.527,
+   "walk_share": 0.458,
+   "moving_share": 0.896,
+   "static_share": 0.0
+  },
+  {
+   "name": "ref-14",
+   "seconds": 121.95,
+   "fps": 60.0,
+   "size": "2160x3840",
+   "shots": 107,
+   "avg_shot": 1.14,
+   "median_shot": 1.133,
+   "cuts_per_10s": 8.69,
+   "cuts_first_3s": 1,
+   "flash_frames": 8,
+   "luma": 0.239,
+   "sat": 0.647,
+   "walk_share": 0.243,
+   "moving_share": 0.761,
+   "static_share": 0.001
+  },
+  {
+   "name": "ref-15",
+   "seconds": 95.8,
+   "fps": 60.001,
+   "size": "2160x3840",
+   "shots": 38,
+   "avg_shot": 2.521,
+   "median_shot": 2.15,
+   "cuts_per_10s": 3.86,
+   "cuts_first_3s": 0,
+   "flash_frames": 0,
+   "luma": 0.388,
+   "sat": 0.547,
+   "walk_share": 0.205,
+   "moving_share": 0.858,
+   "static_share": 0.0
+  },
+  {
+   "name": "ref-16",
+   "seconds": 76.77,
+   "fps": 60.001,
+   "size": "2160x3840",
+   "shots": 46,
+   "avg_shot": 1.669,
+   "median_shot": 1.5,
+   "cuts_per_10s": 5.86,
+   "cuts_first_3s": 1,
+   "flash_frames": 0,
+   "luma": 0.44,
+   "sat": 0.401,
+   "walk_share": 0.304,
+   "moving_share": 0.88,
+   "static_share": 0.0
+  },
+  {
+   "name": "ref-17",
+   "seconds": 35.57,
+   "fps": 60.001,
+   "size": "2160x3840",
+   "shots": 24,
+   "avg_shot": 1.482,
+   "median_shot": 1.225,
+   "cuts_per_10s": 6.47,
+   "cuts_first_3s": 4,
+   "flash_frames": 0,
+   "luma": 0.501,
+   "sat": 0.349,
+   "walk_share": 0.293,
+   "moving_share": 0.732,
+   "static_share": 0.0
+  }
+ ]
+}

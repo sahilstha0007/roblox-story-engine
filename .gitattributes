@@ -1,0 +1,11 @@
+# Text files: normal line endings. Everything that is data must stay byte-for-byte.
+* text=auto
+*.bin binary
+*.npz binary
+*.png binary
+*.jpg binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary
+*.ttf binary
+*.onnx binary

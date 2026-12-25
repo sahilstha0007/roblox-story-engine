@@ -1,0 +1,29 @@
+{
+  "name": "lunchlady",
+  "role": "lunch lady",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "outfit": {
+    "top": {
+      "style": "tee",
+      "color": "#F2F2F2",
+      "sleeves": "short"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#9AA3AD",
+      "shoes": "#FFFFFF"
+    }
+  },
+  "face": null,
+  "accessories": [
+    96968594526885
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "use": "christmas, santa, elves, north pole, workshop, snow, presents, reindeer, sleigh",
+  "look": "day",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [-20, -6, 20, 6],
+  "lanes": [[-60, -3.0, 60, -3.0], [-60, 3.5, 60, 3.5]],
+  "spots": [[-12, -4, 20], [-10, -5, -40], [12, -4.5, -20], [14, -3.5, 30]]
+}

@@ -1,0 +1,10 @@
+{
+  "use": "the town square in front of the maze's great gate: Runners at the start line, the gate closing at sunset, crowds waiting, throwing things over the wall (look day / dusk / night)",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-24, -12, 24, 14],
+  "regions": [[[-300, -260, 300, -14], "grass"], [[-35, -14, 35, 20], "concrete"]],
+  "lanes": [[-60, 12, 60, 12], [-60, 18, 60, 18]],
+  "spots": [[-18, 8, 200], [20, 9, 160], [-14, 15, 210]]
+}

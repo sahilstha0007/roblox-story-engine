@@ -1,0 +1,132 @@
+{
+  "id": "jake",
+  "engine_name": "jake_r15",
+  "display_name": "Jake Kim",
+  "rig": "R15",
+  "age": 18,
+  "age_note": "teen crew leader; exact age not published -- story age",
+  "role_r6": "Jake Kim - Lookism",
+  "engine_build": {
+    "height_r15": 1.07,
+    "height_r6_classic": 1.04,
+    "preset": "muscular_tall",
+    "gender_cast": "male",
+    "mesh_factors": {
+      "width": 1.14,
+      "depth": 1.07,
+      "head_scale": 1.02,
+      "shoulder": 1.24,
+      "waist": 0.9,
+      "hip_scale": 0.86,
+      "thigh_scale": 0.9,
+      "arm_bulk": 1.16,
+      "leg_bulk": 1.02,
+      "belly": 0.0,
+      "jaw_style": "square"
+    },
+    "skin": "#E3AE85",
+    "shoes": "#181920",
+    "hair_style": "slick_back",
+    "hair_color": "#1A1718",
+    "outfit_spec": {
+      "top_style": "blazer",
+      "jacket_color": "#20232E",
+      "collar": true,
+      "neckwear": "tie",
+      "neckwear_color": "#1A1C24",
+      "long_sleeves": true,
+      "shoes_3d": true
+    },
+    "note": "height/preset/mesh factors are the town-engine convention (1.0 = kid); they are NOT Roblox HeightScale values"
+  },
+  "requested_roblox_scales_studio_only": {
+    "HeightScale": 0.94,
+    "WidthScale": 0.9,
+    "HeadScale": 1.0,
+    "BodyTypeScale": 0.5,
+    "ProportionScale": 0.7,
+    "_source": "user_spec Height/Width/BodyType; Head/Proportion proposed_from_build"
+  },
+  "roblox_game_settings_unlock_for_this_character": [
+    "none for this character (all within default 0.90-1.05 / 0-1)"
+  ],
+  "body_colors": {
+    "head": "#E3AE85",
+    "torso": "#E3AE85",
+    "left_arm": "#E3AE85",
+    "right_arm": "#E3AE85",
+    "left_leg": "#E3AE85",
+    "right_leg": "#E3AE85"
+  },
+  "face": {
+    "style": "firm steady, thick angled brows, upturned narrow eyes",
+    "expression_pack_files": [
+      "limb_head.png (neutral)",
+      "limb_head_blink.png",
+      "limb_head_happy.png",
+      "limb_head_smirk.png",
+      "limb_head_angry.png",
+      "limb_head_shocked.png",
+      "limb_head_sad.png",
+      "limb_head_talking_a.png",
+      "limb_head_talking_o.png"
+    ]
+  },
+  "hair_accessory": {
+    "engine_hair_style": "slick_back",
+    "engine_hair_color": "#1A1718",
+    "r6_catalog_ids_cached": [
+      139952763739095
+    ],
+    "note": "R15 hair is a sculpted engine mesh (r15_hair_styles.py); the listed IDs are the R6 source accessories only -- do not use them as R15 catalog slots"
+  },
+  "accessories_by_slot": {
+    "hair": "slick_back sculpted hair, black #1A1718 with loose swept bangs (engine style name)",
+    "face": "none",
+    "neck": "black tie (engine suit build); YOUR hoodie build would have no tie",
+    "shoulder": "none",
+    "front": "TODO front: embroidered chest design (hoodie era) -- painted emblem only possible on a hoodie shell variant",
+    "back": "long coat tail (Big Deal suit era) = TODO back shell variant",
+    "waist": "belt painted"
+  },
+  "clothing": {
+    "description": "ENGINE: black Big Deal-style suit/blazer shell, white shirt, black tie, black trousers. YOUR spec: black hoodie jacket with embroidered chest design over white shirt, black trousers -- hoodie variant NOT built",
+    "engine_equivalent": "3D garment shells (r15_clothes.py outfit_spec) + painted body textures; no layered-clothing catalog slots in this engine"
+  },
+  "shoes": "#181920",
+  "marks": [
+    {
+      "mark": "small scar, left cheek",
+      "implementation": "painted on face texture -- diagonal nose-bridge/cheek line (already in engine)"
+    },
+    {
+      "mark": "irezumi tattoos, both arms (canon)",
+      "implementation": "TODO_NOT_BUILT -- suit sleeves cover arms; needs short/rolled sleeve variant"
+    }
+  ],
+  "animation": {
+    "requested_style": "firm upright leader stance, steady walk (staging note)",
+    "engine_status": "staging/pose note only in this engine -- no per-character idle/walk/run clip asset exists; renderer uses generic locomotion + bounce/moves poses. TODO only if a hero close-up needs a custom retargeted clip."
+  },
+  "voice": {
+    "profile": "firm, steady, mid-low male voice, calm authority",
+    "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+  },
+  "personality": "Steady leader; calm authority that protects his crew without raising his voice.",
+  "canonical_flags": [
+    "Canon: very tall/heavily built, thick sharply angled brows, irezumi both arms, usual outfit Big Deal suit + long coat (hoodie/casual also worn); wiki lists no cheek scar"
+  ],
+  "conflicts_rule_wins": [
+    "your hoodie + cheek scar vs engine suit + painted scar: scar kept (your design), suit kept (canon usual); flag both"
+  ],
+  "todo": [
+    "TODO hoodie variant with chest emblem paint if you shoot casual Jake",
+    "TODO irezumi sleeve paint on a rolled-sleeve variant"
+  ],
+  "files": {
+    "r6_spec": "avatars_classic/jake.json",
+    "built_r15": "assets/avatars_r15/jake_r15/",
+    "face_r6_256": "assets/generated/faces_classic/jake.png",
+    "face_1024": "assets/generated/faces/jake.png"
+  }
+}

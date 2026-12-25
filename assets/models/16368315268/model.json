@@ -1,0 +1,18 @@
+{
+ "id": 16368315268,
+ "name": "MailBox",
+ "size_studs": [
+  2.200103011727151,
+  1.5486883446574211,
+  4.850014746189117
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 10,
+  "wedges": 0,
+  "meshes": 0,
+  "unions": 1,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

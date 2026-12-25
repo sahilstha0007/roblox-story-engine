@@ -1,0 +1,10 @@
+{
+  "use": "aerial view of the whole town surrounded by the maze ring (wide/top shots on a frames box)",
+  "look": "aerial",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-14, -14, 14, 14],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

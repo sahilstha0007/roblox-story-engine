@@ -1,0 +1,18 @@
+{
+ "id": 5003870763,
+ "name": "Bush",
+ "size_studs": [
+  6.806553363800049,
+  8.764686584472656,
+  4.940393447875977
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 0,
+  "wedges": 0,
+  "meshes": 1,
+  "unions": 0,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

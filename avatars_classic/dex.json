@@ -1,0 +1,19 @@
+{
+  "name": "dex",
+  "role": "classmate",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    71242032892085
+  ],
+  "shirt": 5861582728,
+  "pants": 3890514537
+}

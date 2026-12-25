@@ -1,0 +1,41 @@
+{
+  "name": "johan_r15",
+  "rig_type": "R15",
+  "gender": "male",
+  "preset": "model_athletic",
+  "jaw_style": "v_jaw",
+  "hair_style": "shaggy_brown",
+  "total_height": 5.0201,
+  "eye_height": 4.4375,
+  "hip_height": 2.0882,
+  "foot_min_z": 0.0,
+  "root_offset_z": 2.08822,
+  "expressions": [
+    "neutral",
+    "blink",
+    "happy",
+    "smirk",
+    "angry",
+    "shocked",
+    "sad",
+    "talking_a",
+    "talking_o"
+  ],
+  "joints": [
+    "LowerTorso",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot"
+  ]
+}

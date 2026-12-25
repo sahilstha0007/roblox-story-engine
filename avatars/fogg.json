@@ -1,0 +1,30 @@
+{
+  "name": "fogg",
+  "role": "mailman Mr. Fogg",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "outfit": {
+    "top": {
+      "style": "shirt_tie",
+      "color": "#93C5FD",
+      "tie": "#1E3A8A"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#1E3A8A",
+      "shoes": "#111111"
+    }
+  },
+  "face": null,
+  "accessories": [
+    120285082486114,
+    129917196677493
+  ]
+}

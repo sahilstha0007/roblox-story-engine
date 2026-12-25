@@ -1,0 +1,29 @@
+{
+  "name": "mrsclaus",
+  "role": "mrs claus",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#F2C6A8",
+    "torso": "#F2C6A8",
+    "left_arm": "#F2C6A8",
+    "right_arm": "#F2C6A8",
+    "left_leg": "#F2C6A8",
+    "right_leg": "#F2C6A8"
+  },
+  "outfit": {
+    "top": {
+      "style": "sweater",
+      "color": "#C8102E"
+    },
+    "bottom": {
+      "style": "skirt",
+      "color": "#C8102E",
+      "shoes": "#1A1A1A"
+    }
+  },
+  "face": null,
+  "accessories": [
+    91787485086383,
+    84479358119746
+  ]
+}

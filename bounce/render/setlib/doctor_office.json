@@ -1,0 +1,9 @@
+{
+  "use": "doctor's office, exam room, check-up, clinic, hospital room, nurse, sick kid",
+  "look": "room",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [-8, -3, 8, 6],
+  "lanes": [],
+  "spots": [[-10, 4, 140], [10, 5, 200]]
+}

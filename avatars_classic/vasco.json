@@ -1,0 +1,33 @@
+{
+  "name": "vasco",
+  "role": "Vasco (Lee Eun-tae) - Lookism",
+  "height": 1.12,
+  "body_colors": {
+    "head": "#D9A074",
+    "torso": "#D9A074",
+    "left_arm": "#D9A074",
+    "right_arm": "#D9A074",
+    "left_leg": "#D9A074",
+    "right_leg": "#D9A074"
+  },
+  "face": "assets/generated/faces_classic/vasco.png",
+  "accessories": [
+    78195816190825
+  ],
+  "outfit": {
+    "top": {
+      "style": "jacket",
+      "color": "#1A1B20",
+      "trim": "#0E0F12",
+      "inner": "#1A1B20"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#17181D",
+      "shoes": "#F2F0EB",
+      "sole": "#C9C9C4"
+    }
+  },
+  "voice": "deep, slow, confident, calm and powerful with a slight growl",
+  "_note": "Reference sheet: messy black hair (Kai hair), black zip jacket with a white V emblem on the chest, black trousers, white sneakers. Tallest and broadest, tan skin. Rebuild: faces -> lookism_cast_specs.py vasco -> lookism_cast_paint.py vasco -> lookism_cast_detail.py vasco -> lookism_cast_proportions.py vasco"
+}

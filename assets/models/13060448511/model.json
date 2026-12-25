@@ -1,0 +1,18 @@
+{
+ "id": 13060448511,
+ "name": "School Chair and Desk",
+ "size_studs": [
+  3.39777304322061,
+  3.6058041727578534,
+  3.7550021409988403
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 41,
+  "wedges": 0,
+  "meshes": 3,
+  "unions": 1,
+  "skipped": 1,
+  "mesh_fail": 0
+ }
+}

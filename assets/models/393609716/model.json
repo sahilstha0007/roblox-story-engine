@@ -1,0 +1,18 @@
+{
+ "id": 393609716,
+ "name": "Picnic bench",
+ "size_studs": [
+  10.000000139876391,
+  8.800001462353293,
+  4.000002016348745
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 23,
+  "wedges": 0,
+  "meshes": 0,
+  "unions": 0,
+  "skipped": 4,
+  "mesh_fail": 0
+ }
+}

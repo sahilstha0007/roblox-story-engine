@@ -1,0 +1,18 @@
+{
+ "id": 116789605263815,
+ "name": "Wall Clock",
+ "size_studs": [
+  0.2000002501565632,
+  2.199999762678317,
+  2.1999997707632417
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 0,
+  "wedges": 0,
+  "meshes": 0,
+  "unions": 1,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

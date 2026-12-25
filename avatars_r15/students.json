@@ -1,0 +1,149 @@
+{
+  "note": "Generic students are NOT new files in this engine (rule wins): reuse bundled cast in the classic pipeline. Heights below are the requested Roblox-Studio HeightScale spread 0.85-0.97 mapped to bundled engine heights.",
+  "students": [
+    {
+      "variant": "student_01",
+      "reuse_bundled_id": "ben",
+      "requested_roblox_HeightScale": 0.85,
+      "engine_r6_height": 1.0,
+      "role_r6": "classmate",
+      "uniform": "school uniform from the bundled character's own outfit (classic pipeline); no new R15 build",
+      "hair_note": "bundled character hair/accessories as-is",
+      "todo": [
+        "TODO only if R15 generics are ever approved: build 6-8 gender/preset variants via r15_cast.py build <new_id> --gender ... --height ... (new files, needs approval; rule currently says reuse)"
+      ],
+      "animation": "standard student walk/idle from renderer; vary by staging, not by clip asset",
+      "voice": {
+        "profile": null,
+        "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+      },
+      "personality": "background student -- one-word reactions only, no dialogue characterisation"
+    },
+    {
+      "variant": "student_02",
+      "reuse_bundled_id": "kai",
+      "requested_roblox_HeightScale": 0.88,
+      "engine_r6_height": 1.0,
+      "role_r6": "classmate",
+      "uniform": "school uniform from the bundled character's own outfit (classic pipeline); no new R15 build",
+      "hair_note": "bundled character hair/accessories as-is",
+      "todo": [
+        "TODO only if R15 generics are ever approved: build 6-8 gender/preset variants via r15_cast.py build <new_id> --gender ... --height ... (new files, needs approval; rule currently says reuse)"
+      ],
+      "animation": "standard student walk/idle from renderer; vary by staging, not by clip asset",
+      "voice": {
+        "profile": null,
+        "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+      },
+      "personality": "background student -- one-word reactions only, no dialogue characterisation"
+    },
+    {
+      "variant": "student_03",
+      "reuse_bundled_id": "lily",
+      "requested_roblox_HeightScale": 0.9,
+      "engine_r6_height": 1.0,
+      "role_r6": "classmate (girl)",
+      "uniform": "school uniform from the bundled character's own outfit (classic pipeline); no new R15 build",
+      "hair_note": "bundled character hair/accessories as-is",
+      "todo": [
+        "TODO only if R15 generics are ever approved: build 6-8 gender/preset variants via r15_cast.py build <new_id> --gender ... --height ... (new files, needs approval; rule currently says reuse)"
+      ],
+      "animation": "standard student walk/idle from renderer; vary by staging, not by clip asset",
+      "voice": {
+        "profile": null,
+        "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+      },
+      "personality": "background student -- one-word reactions only, no dialogue characterisation"
+    },
+    {
+      "variant": "student_04",
+      "reuse_bundled_id": "dex",
+      "requested_roblox_HeightScale": 0.92,
+      "engine_r6_height": 1.0,
+      "role_r6": "classmate",
+      "uniform": "school uniform from the bundled character's own outfit (classic pipeline); no new R15 build",
+      "hair_note": "bundled character hair/accessories as-is",
+      "todo": [
+        "TODO only if R15 generics are ever approved: build 6-8 gender/preset variants via r15_cast.py build <new_id> --gender ... --height ... (new files, needs approval; rule currently says reuse)"
+      ],
+      "animation": "standard student walk/idle from renderer; vary by staging, not by clip asset",
+      "voice": {
+        "profile": null,
+        "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+      },
+      "personality": "background student -- one-word reactions only, no dialogue characterisation"
+    },
+    {
+      "variant": "student_05",
+      "reuse_bundled_id": "zoe",
+      "requested_roblox_HeightScale": 0.94,
+      "engine_r6_height": 1.0,
+      "role_r6": "classmate (girl)",
+      "uniform": "school uniform from the bundled character's own outfit (classic pipeline); no new R15 build",
+      "hair_note": "bundled character hair/accessories as-is",
+      "todo": [
+        "TODO only if R15 generics are ever approved: build 6-8 gender/preset variants via r15_cast.py build <new_id> --gender ... --height ... (new files, needs approval; rule currently says reuse)"
+      ],
+      "animation": "standard student walk/idle from renderer; vary by staging, not by clip asset",
+      "voice": {
+        "profile": null,
+        "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+      },
+      "personality": "background student -- one-word reactions only, no dialogue characterisation"
+    },
+    {
+      "variant": "student_06",
+      "reuse_bundled_id": "nora",
+      "requested_roblox_HeightScale": 0.95,
+      "engine_r6_height": 1.0,
+      "role_r6": "best friend (girl)",
+      "uniform": "school uniform from the bundled character's own outfit (classic pipeline); no new R15 build",
+      "hair_note": "bundled character hair/accessories as-is",
+      "todo": [
+        "TODO only if R15 generics are ever approved: build 6-8 gender/preset variants via r15_cast.py build <new_id> --gender ... --height ... (new files, needs approval; rule currently says reuse)"
+      ],
+      "animation": "standard student walk/idle from renderer; vary by staging, not by clip asset",
+      "voice": {
+        "profile": null,
+        "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+      },
+      "personality": "background student -- one-word reactions only, no dialogue characterisation"
+    },
+    {
+      "variant": "student_07",
+      "reuse_bundled_id": "tess",
+      "requested_roblox_HeightScale": 0.97,
+      "engine_r6_height": 1.0,
+      "role_r6": "quiet girl with a camera",
+      "uniform": "school uniform from the bundled character's own outfit (classic pipeline); no new R15 build",
+      "hair_note": "bundled character hair/accessories as-is",
+      "todo": [
+        "TODO only if R15 generics are ever approved: build 6-8 gender/preset variants via r15_cast.py build <new_id> --gender ... --height ... (new files, needs approval; rule currently says reuse)"
+      ],
+      "animation": "standard student walk/idle from renderer; vary by staging, not by clip asset",
+      "voice": {
+        "profile": null,
+        "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+      },
+      "personality": "background student -- one-word reactions only, no dialogue characterisation"
+    },
+    {
+      "variant": "student_08",
+      "reuse_bundled_id": "theo",
+      "requested_roblox_HeightScale": 0.86,
+      "engine_r6_height": 1.0,
+      "role_r6": "shy kid",
+      "uniform": "school uniform from the bundled character's own outfit (classic pipeline); no new R15 build",
+      "hair_note": "bundled character hair/accessories as-is",
+      "todo": [
+        "TODO only if R15 generics are ever approved: build 6-8 gender/preset variants via r15_cast.py build <new_id> --gender ... --height ... (new files, needs approval; rule currently says reuse)"
+      ],
+      "animation": "standard student walk/idle from renderer; vary by staging, not by clip asset",
+      "voice": {
+        "profile": null,
+        "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+      },
+      "personality": "background student -- one-word reactions only, no dialogue characterisation"
+    }
+  ]
+}

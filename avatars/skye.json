@@ -1,0 +1,29 @@
+{
+  "name": "skye",
+  "role": "influencer girl",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#EDBE98",
+    "torso": "#EDBE98",
+    "left_arm": "#EDBE98",
+    "right_arm": "#EDBE98",
+    "left_leg": "#EDBE98",
+    "right_leg": "#EDBE98"
+  },
+  "outfit": {
+    "top": {
+      "style": "tee",
+      "color": "#F9A8D4"
+    },
+    "bottom": {
+      "style": "skirt",
+      "color": "#FFFFFF",
+      "shoes": "#F472B6"
+    }
+  },
+  "face": null,
+  "accessories": [
+    5645317235,
+    13395037201
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "daniel_r15",
+  "rig_type": "R15",
+  "gender": "male",
+  "preset": "chubby",
+  "jaw_style": "chubby",
+  "hair_style": "messy_bowl",
+  "total_height": 4.3803,
+  "eye_height": 3.7863,
+  "hip_height": 1.7196,
+  "foot_min_z": 0.0,
+  "root_offset_z": 1.71964,
+  "expressions": [
+    "neutral",
+    "blink",
+    "happy",
+    "smirk",
+    "angry",
+    "shocked",
+    "sad",
+    "talking_a",
+    "talking_o"
+  ],
+  "joints": [
+    "LowerTorso",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot"
+  ]
+}

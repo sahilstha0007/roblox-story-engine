@@ -1,0 +1,132 @@
+{
+  "id": "mrs_park",
+  "engine_name": "mrs_park_r15",
+  "display_name": "Mrs. Park (Seonhui Park)",
+  "rig": "R15",
+  "age": "~44 (unverified)",
+  "age_note": "middle-aged mother; wiki gives no exact age -- approximate story age only",
+  "role_r6": "Mrs. Park (Daniel's mother) - Lookism",
+  "engine_build": {
+    "height_r15": 0.88,
+    "height_r6_classic": 1.1,
+    "preset": "mature",
+    "gender_cast": "female",
+    "mesh_factors": {
+      "width": 1.08,
+      "depth": 1.1,
+      "head_scale": 1.0,
+      "shoulder": 1.02,
+      "waist": 1.06,
+      "hip_scale": 0.98,
+      "thigh_scale": 0.96,
+      "arm_bulk": 1.02,
+      "leg_bulk": 1.02,
+      "belly": 0.14,
+      "jaw_style": "soft_fem"
+    },
+    "skin": "#E7B58E",
+    "shoes": "#F2F0EB",
+    "hair_style": "mature_bob",
+    "hair_color": "#3D2B24",
+    "outfit_spec": {
+      "top_style": "cardigan",
+      "jacket_color": "#C9B18C",
+      "collar": false,
+      "skirt": false,
+      "long_sleeves": true,
+      "shoes_3d": true
+    },
+    "note": "height/preset/mesh factors are the town-engine convention (1.0 = kid); they are NOT Roblox HeightScale values"
+  },
+  "requested_roblox_scales_studio_only": {
+    "HeightScale": 0.8,
+    "WidthScale": 1.0,
+    "HeadScale": 1.0,
+    "BodyTypeScale": 0.7,
+    "ProportionScale": 0.3,
+    "_source": "user_spec"
+  },
+  "roblox_game_settings_unlock_for_this_character": [
+    "HeightScale min must unlock below 0.90 (this character: 0.8)"
+  ],
+  "body_colors": {
+    "head": "#E7B58E",
+    "torso": "#E7B58E",
+    "left_arm": "#E7B58E",
+    "right_arm": "#E7B58E",
+    "left_leg": "#E7B58E",
+    "right_leg": "#E7B58E"
+  },
+  "face": {
+    "style": "kind tired face, worried eyes, faint smile lines (soft expression pack; closed happy eyes in R6 reference build)",
+    "expression_pack_files": [
+      "limb_head.png (neutral)",
+      "limb_head_blink.png",
+      "limb_head_happy.png",
+      "limb_head_smirk.png",
+      "limb_head_angry.png",
+      "limb_head_shocked.png",
+      "limb_head_sad.png",
+      "limb_head_talking_a.png",
+      "limb_head_talking_o.png"
+    ]
+  },
+  "hair_accessory": {
+    "engine_hair_style": "mature_bob",
+    "engine_hair_color": "#3D2B24",
+    "r6_catalog_ids_cached": [
+      14770789212
+    ],
+    "note": "R15 hair is a sculpted engine mesh (r15_hair_styles.py); the listed IDs are the R6 source accessories only -- do not use them as R15 catalog slots"
+  },
+  "accessories_by_slot": {
+    "hair": "mature_bob sculpted hair, dark brown #3D2B24 (your low bun is NOT built -- see canon flag)",
+    "face": "none",
+    "neck": "none",
+    "shoulder": "none",
+    "front": "apron panel painted on torso texture (white rectangle over floral dress)",
+    "back": "none",
+    "waist": "TODO waist: tied apron strings / cardigan tie -- painted only"
+  },
+  "clothing": {
+    "description": "beige cardigan (3D shell #C9B18C) over white floral dress (painted pink blossoms), white shoes",
+    "engine_equivalent": "3D garment shells (r15_clothes.py outfit_spec) + painted body textures; no layered-clothing catalog slots in this engine"
+  },
+  "shoes": "#F2F0EB",
+  "marks": [
+    {
+      "mark": "faint smile lines / tired eyes",
+      "implementation": "soft face painter; no dedicated scar/mark decal"
+    },
+    {
+      "mark": "apron",
+      "implementation": "painted torso panel, not a front accessory asset"
+    }
+  ],
+  "animation": {
+    "requested_style": "slow stooped small steps, busy hands (folding/selling work) -- staging note; idle: gentle sway, hands clasped",
+    "engine_status": "staging/pose note only in this engine -- no per-character idle/walk/run clip asset exists; renderer uses generic locomotion + bounce/moves poses. TODO only if a hero close-up needs a custom retargeted clip."
+  },
+  "voice": {
+    "profile": "warm, soft, motherly, slightly shaky when worried",
+    "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+  },
+  "personality": "Gentle and self-sacrificing; hides worry behind food and soft scolding.",
+  "canonical_flags": [
+    "Canon: short tightly permed black hair, dark slit eyes, white shirt + flower pants + blue flip-flops (youth: wavy shoulder hair + bangs)"
+  ],
+  "conflicts_rule_wins": [
+    "requested id mom NOT used -- mom is bundled cast (rule wins); engine id is mrs_park",
+    "your low bun + long skirt + apron outfit is kept only as cardigan/floral-dress paint; canon flower pants/flip-flops are NOT built"
+  ],
+  "todo": [
+    "TODO apron as front accessory mesh if apron must read in close-up",
+    "TODO flip-flop shoe paint variant if you shoot canon home scenes"
+  ],
+  "files": {
+    "r6_spec": "avatars_classic/mrs_park.json",
+    "built_r15": "assets/avatars_r15/mrs_park_r15/",
+    "face_r6_256": "assets/generated/faces_classic/mrs_park.png",
+    "face_1024": "assets/generated/faces/mrs_park.png"
+  }
+}

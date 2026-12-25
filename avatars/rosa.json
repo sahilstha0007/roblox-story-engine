@@ -1,0 +1,28 @@
+{
+  "name": "rosa",
+  "role": "remy's mom",
+  "height": 1.16,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "outfit": {
+    "top": {
+      "style": "sweater",
+      "color": "#0EA5E9"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#1F2937",
+      "shoes": "#7C2D12"
+    }
+  },
+  "face": null,
+  "accessories": [
+    112754742554681
+  ]
+}

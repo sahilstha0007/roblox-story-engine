@@ -1,0 +1,28 @@
+{
+  "name": "remy",
+  "role": "main kid (selfies)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "outfit": {
+    "top": {
+      "style": "hoodie",
+      "color": "#F97316"
+    },
+    "bottom": {
+      "style": "jeans",
+      "color": "#334155",
+      "shoes": "#FFFFFF"
+    }
+  },
+  "face": null,
+  "accessories": [
+    139952763739095
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "mona",
+  "role": "Mona",
+  "height": 1.1,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/mona.png",
+  "accessories": [
+    5645317235
+  ],
+  "outfit": {
+    "top": {
+      "style": "dress",
+      "color": "#8E1420",
+      "trim": "#6E0E1A"
+    },
+    "bottom": {
+      "style": "skirt",
+      "color": "#8E1420",
+      "shoes": "#141416",
+      "sole": "#2A2A2E"
+    }
+  },
+  "_note": "Built-only edits: Sam hair fringe lift (front z<-0.55 raised) + legs widened + body.png texture paint per SAHIL/PRASHNA method. Rebuild order: build -> hair lift -> leg widen -> texture paint -> render."
+}

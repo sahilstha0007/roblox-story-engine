@@ -1,0 +1,18 @@
+{
+ "id": 115166383514065,
+ "name": "Picket fence",
+ "size_studs": [
+  19.00000003019916,
+  0.7000200874227858,
+  4.500000008742278
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 41,
+  "wedges": 0,
+  "meshes": 0,
+  "unions": 0,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

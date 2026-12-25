@@ -1,0 +1,1028 @@
+{
+ "_doc": "Words a line can name that MUST be visibly staged in that beat (user rule 2026-11-19: the picture shows what the narrator says). Each entry: words (forms that trigger it), need (ANY one of these satisfies it; 'a+b' = both). Evidence: set:<set>, prop:<name> (a plan prop with that name), model:<name> (a prop with a real model, not a box), held:<item> (do hold/selfie/photo), verb:<verb>, creature:<style> (turkeys entry), bus, crowd (followers block or 6+ extras). Add words as new stories need them. A beat may waive one with \"not_shown\": {\"word\": \"why\"}; check prints every waiver for the user.",
+ "entries": [
+  {
+   "words": [
+    "controller",
+    "controllers"
+   ],
+   "need": [
+    "held:controller"
+   ]
+  },
+  {
+   "words": [
+    "phone",
+    "phones",
+    "selfie",
+    "selfies"
+   ],
+   "need": [
+    "held:phone"
+   ]
+  },
+  {
+   "words": [
+    "camera"
+   ],
+   "need": [
+    "held:camera"
+   ]
+  },
+  {
+   "words": [
+    "pizza"
+   ],
+   "need": [
+    "held:pizza",
+    "prop:pizza",
+    "held:pizza_box",
+    "prop:pizza_box",
+    "held:pizza_box_open",
+    "prop:pizza_box_open",
+    "held:pizza_slice",
+    "set:maze_exit"
+   ]
+  },
+  {
+   "words": [
+    "skateboard",
+    "skateboards"
+   ],
+   "need": [
+    "held:skateboard",
+    "prop:skateboard"
+   ]
+  },
+  {
+   "words": [
+    "soda",
+    "sodas",
+    "drink"
+   ],
+   "need": [
+    "held:soda",
+    "prop:soda"
+   ]
+  },
+  {
+   "words": [
+    "homework",
+    "notebook"
+   ],
+   "need": [
+    "prop:homework",
+    "held:homework"
+   ]
+  },
+  {
+   "words": [
+    "knife"
+   ],
+   "need": [
+    "held:knife",
+    "prop:knife"
+   ]
+  },
+  {
+   "words": [
+    "coffee",
+    "mug"
+   ],
+   "need": [
+    "held:mug",
+    "prop:mug"
+   ]
+  },
+  {
+   "words": [
+    "lamp"
+   ],
+   "need": [
+    "prop:lamp"
+   ]
+  },
+  {
+   "words": [
+    "mud",
+    "muddy"
+   ],
+   "need": [
+    "prop:mud"
+   ]
+  },
+  {
+   "words": [
+    "cookie",
+    "cookies"
+   ],
+   "need": [
+    "prop:cookie jar",
+    "prop:cookies",
+    "held:cookie"
+   ]
+  },
+  {
+   "words": [
+    "plate",
+    "plates"
+   ],
+   "need": [
+    "prop:plates",
+    "set:dining_room"
+   ]
+  },
+  {
+   "words": [
+    "remote"
+   ],
+   "need": [
+    "prop:remote",
+    "held:remote"
+   ]
+  },
+  {
+   "words": [
+    "bike",
+    "bicycle"
+   ],
+   "need": [
+    "prop:bike",
+    "verb:ride"
+   ]
+  },
+  {
+   "words": [
+    "toothbrush",
+    "teeth"
+   ],
+   "need": [
+    "held:toothbrush"
+   ]
+  },
+  {
+   "words": [
+    "ticket",
+    "tickets"
+   ],
+   "need": [
+    "held:ticket",
+    "prop:ticket"
+   ]
+  },
+  {
+   "words": [
+    "tray",
+    "trays"
+   ],
+   "need": [
+    "prop:tray",
+    "held:tray",
+    "set:cafeteria"
+   ]
+  },
+  {
+   "words": [
+    "lunch"
+   ],
+   "need": [
+    "set:cafeteria",
+    "prop:lunch",
+    "held:lunch",
+    "held:tray"
+   ]
+  },
+  {
+   "words": [
+    "door"
+   ],
+   "need": [
+    "prop:door",
+    "verb:open_door",
+    "set:school_hall",
+    "set:bedroom",
+    "set:maze_deadend",
+    "set:maze_exit",
+    "prop:door_leaf",
+    "set:snow_cabin",
+    "set:snow_house"
+   ]
+  },
+  {
+   "words": [
+    "nest"
+   ],
+   "need": [
+    "prop:nest"
+   ]
+  },
+  {
+   "words": [
+    "ham"
+   ],
+   "need": [
+    "set:dining_room"
+   ]
+  },
+  {
+   "words": [
+    "turkey",
+    "turkeys",
+    "gobble"
+   ],
+   "need": [
+    "creature:turkey",
+    "set:dining_room"
+   ]
+  },
+  {
+   "words": [
+    "pigeon",
+    "pigeons"
+   ],
+   "need": [
+    "creature:pigeon"
+   ]
+  },
+  {
+   "words": [
+    "bus"
+   ],
+   "need": [
+    "bus",
+    "prop:bus"
+   ]
+  },
+  {
+   "words": [
+    "desk"
+   ],
+   "need": [
+    "set:bedroom",
+    "prop:desk"
+   ]
+  },
+  {
+   "words": [
+    "bed"
+   ],
+   "need": [
+    "set:bedroom"
+   ]
+  },
+  {
+   "words": [
+    "mirror"
+   ],
+   "need": [
+    "set:bedroom",
+    "prop:mirror"
+   ]
+  },
+  {
+   "words": [
+    "night-lights",
+    "night-light",
+    "nightlight"
+   ],
+   "need": [
+    "prop:night-lights"
+   ]
+  },
+  {
+   "words": [
+    "swing",
+    "swings"
+   ],
+   "need": [
+    "prop:swing",
+    "verb:swing"
+   ]
+  },
+  {
+   "words": [
+    "bleachers"
+   ],
+   "need": [
+    "prop:bleachers"
+   ]
+  },
+  {
+   "words": [
+    "stairs",
+    "steps",
+    "staircase"
+   ],
+   "need": [
+    "prop:stairs"
+   ]
+  },
+  {
+   "words": [
+    "table"
+   ],
+   "need": [
+    "set:dining_room",
+    "set:cafeteria",
+    "prop:table"
+   ]
+  },
+  {
+   "words": [
+    "bathroom",
+    "toilet"
+   ],
+   "need": [
+    "set:bathroom"
+   ]
+  },
+  {
+   "words": [
+    "kitchen"
+   ],
+   "need": [
+    "set:dining_room",
+    "set:kitchen"
+   ]
+  },
+  {
+   "words": [
+    "classroom",
+    "class"
+   ],
+   "need": [
+    "set:classroom",
+    "set:school_hall"
+   ]
+  },
+  {
+   "words": [
+    "lawn",
+    "yard"
+   ],
+   "need": [
+    "set:driveway"
+   ]
+  },
+  {
+   "words": [
+    "cafeteria"
+   ],
+   "need": [
+    "set:cafeteria"
+   ]
+  },
+  {
+   "words": [
+    "hallway",
+    "hall",
+    "halls"
+   ],
+   "need": [
+    "set:school_hall",
+    "set:school_hall_night",
+    "set:maze_hall",
+    "set:maze_deadend"
+   ]
+  },
+  {
+   "words": [
+    "bedroom",
+    "room"
+   ],
+   "need": [
+    "set:bedroom"
+   ]
+  },
+  {
+   "words": [
+    "park",
+    "playground",
+    "recess"
+   ],
+   "need": [
+    "set:park",
+    "set:playground"
+   ]
+  },
+  {
+   "words": [
+    "sidewalk",
+    "street",
+    "road"
+   ],
+   "need": [
+    "set:school_front",
+    "set:driveway"
+   ]
+  },
+  {
+   "words": [
+    "driveway",
+    "house",
+    "home"
+   ],
+   "need": [
+    "set:driveway",
+    "set:bedroom",
+    "set:dining_room",
+    "set:snow_house"
+   ]
+  },
+  {
+   "words": [
+    "bench"
+   ],
+   "need": [
+    "set:park",
+    "set:school_front",
+    "prop:bench"
+   ]
+  },
+  {
+   "words": [
+    "slide"
+   ],
+   "need": [
+    "prop:slide",
+    "verb:slide_down"
+   ]
+  },
+  {
+   "words": [
+    "sit",
+    "sat",
+    "sitting",
+    "seat",
+    "seated"
+   ],
+   "need": [
+    "verb:sit"
+   ]
+  },
+  {
+   "words": [
+    "sleep",
+    "slept",
+    "sleeping",
+    "asleep"
+   ],
+   "need": [
+    "verb:sleep",
+    "verb:lie",
+    "face:sleep"
+   ]
+  },
+  {
+   "words": [
+    "eat",
+    "ate",
+    "eating"
+   ],
+   "need": [
+    "verb:eat"
+   ]
+  },
+  {
+   "words": [
+    "ride",
+    "rode",
+    "riding"
+   ],
+   "need": [
+    "verb:ride"
+   ]
+  },
+  {
+   "words": [
+    "brush",
+    "brushed",
+    "brushing"
+   ],
+   "need": [
+    "verb:loop+held:toothbrush"
+   ]
+  },
+  {
+   "words": [
+    "hug",
+    "hugged",
+    "hugging"
+   ],
+   "need": [
+    "verb:hug"
+   ]
+  },
+  {
+   "words": [
+    "carry",
+    "carried",
+    "carrying"
+   ],
+   "need": [
+    "verb:carry",
+    "held:*"
+   ]
+  },
+  {
+   "words": [
+    "gave",
+    "give",
+    "handed",
+    "hands"
+   ],
+   "need": [
+    "verb:give"
+   ]
+  },
+  {
+   "words": [
+    "fall",
+    "fell",
+    "falls",
+    "falling",
+    "faceplant",
+    "faceplanted"
+   ],
+   "need": [
+    "verb:fall",
+    "verb:drop",
+    "verb:fall_back",
+    "verb:sink"
+   ]
+  },
+  {
+   "words": [
+    "jump",
+    "jumped",
+    "jumps"
+   ],
+   "need": [
+    "verb:jump",
+    "verb:hop"
+   ]
+  },
+  {
+   "words": [
+    "sink",
+    "sank",
+    "sinks"
+   ],
+   "need": [
+    "verb:sink"
+   ]
+  },
+  {
+   "words": [
+    "popped",
+    "pop"
+   ],
+   "need": [
+    "bug:antennae",
+    "verb:pop"
+   ]
+  },
+  {
+   "words": [
+    "wave",
+    "waved"
+   ],
+   "need": [
+    "verb:wave"
+   ]
+  },
+  {
+   "words": [
+    "point",
+    "pointed"
+   ],
+   "need": [
+    "verb:point"
+   ]
+  },
+  {
+   "words": [
+    "walk",
+    "walked",
+    "walking"
+   ],
+   "need": [
+    "verb:walk",
+    "verb:run"
+   ]
+  },
+  {
+   "words": [
+    "run",
+    "ran",
+    "running",
+    "sprint",
+    "sprinted"
+   ],
+   "need": [
+    "verb:run"
+   ]
+  },
+  {
+   "words": [
+    "cry",
+    "cried",
+    "crying",
+    "tears"
+   ],
+   "need": [
+    "face:cry",
+    "face:sob",
+    "face:teary"
+   ]
+  },
+  {
+   "words": [
+    "laugh",
+    "laughed",
+    "laughing"
+   ],
+   "need": [
+    "face:joy",
+    "face:grin",
+    "face:happy"
+   ]
+  },
+  {
+   "words": [
+    "gasp",
+    "gasped"
+   ],
+   "need": [
+    "verb:shock",
+    "face:shock"
+   ]
+  },
+  {
+   "words": [
+    "followers",
+    "crowd",
+    "parade"
+   ],
+   "need": [
+    "crowd"
+   ]
+  },
+  {
+   "words": [
+    "spots",
+    "spot",
+    "spotted"
+   ],
+   "need": [
+    "bug:spots"
+   ]
+  },
+  {
+   "words": [
+    "antennae",
+    "antenna"
+   ],
+   "need": [
+    "bug:antennae",
+    "creature:bug"
+   ]
+  },
+  {
+   "words": [
+    "wings",
+    "wing"
+   ],
+   "need": [
+    "bug:wings",
+    "creature:firefly",
+    "creature:queen"
+   ]
+  },
+  {
+   "words": [
+    "beetle",
+    "beetles"
+   ],
+   "need": [
+    "creature:beetle"
+   ]
+  },
+  {
+   "words": [
+    "ladybug",
+    "ladybugs"
+   ],
+   "need": [
+    "creature:ladybug"
+   ]
+  },
+  {
+   "words": [
+    "firefly",
+    "fireflies"
+   ],
+   "need": [
+    "creature:firefly"
+   ]
+  },
+  {
+   "words": [
+    "bug",
+    "bugs",
+    "cooties",
+    "cootie"
+   ],
+   "need": [
+    "bug:spots",
+    "creature:bug",
+    "verb:draw"
+   ]
+  },
+  {
+   "words": [
+    "queen"
+   ],
+   "need": [
+    "creature:queen"
+   ]
+  },
+  {
+   "words": [
+    "marker",
+    "markers"
+   ],
+   "need": [
+    "held:marker",
+    "prop:marker"
+   ]
+  },
+  {
+   "words": [
+    "draw",
+    "drew",
+    "drawing",
+    "circle"
+   ],
+   "need": [
+    "verb:draw"
+   ]
+  },
+  {
+   "words": [
+    "high-five",
+    "high-fived",
+    "high-fives",
+    "fives"
+   ],
+   "need": [
+    "verb:high_five"
+   ]
+  },
+  {
+   "words": [
+    "flying",
+    "flew",
+    "fly",
+    "hover",
+    "landed"
+   ],
+   "need": [
+    "verb:fly",
+    "verb:land",
+    "creature:firefly"
+   ]
+  },
+  {
+   "words": [
+    "sandbox",
+    "sand"
+   ],
+   "need": [
+    "prop:sandbox",
+    "set:playground"
+   ]
+  },
+  {
+   "words": [
+    "doctor",
+    "hospital",
+    "clinic"
+   ],
+   "need": [
+    "set:doctor_office",
+    "verb:scoop"
+   ]
+  },
+  {
+   "words": [
+    "weddings",
+    "wedding",
+    "bride",
+    "groom"
+   ],
+   "need": [
+    "prop:wedding_arch"
+   ]
+  },
+  {
+   "words": [
+    "noodles",
+    "noodle"
+   ],
+   "need": [
+    "held:pool_noodle",
+    "prop:pool_noodle"
+   ]
+  },
+  {
+   "words": [
+    "mitts",
+    "mitt"
+   ],
+   "need": [
+    "held:oven_mitt",
+    "prop:oven_mitt"
+   ]
+  },
+  {
+   "words": [
+    "tv",
+    "television"
+   ],
+   "need": [
+    "prop:console",
+    "prop:tv"
+   ]
+  },
+  {
+   "words": [
+    "announcements",
+    "microphone",
+    "mic"
+   ],
+   "need": [
+    "prop:microphone"
+   ]
+  },
+  {
+   "words": [
+    "soccer",
+    "ball"
+   ],
+   "need": [
+    "prop:soccer_ball"
+   ]
+  },
+  {
+   "words": [
+    "breakfast",
+    "cereal"
+   ],
+   "need": [
+    "prop:cereal_bowl",
+    "set:dining_room"
+   ]
+  },
+  {
+   "words": [
+    "photo",
+    "photos",
+    "picture"
+   ],
+   "need": [
+    "verb:photo",
+    "prop:shelf_photo",
+    "held:camera"
+   ]
+  },
+  {
+   "words": [
+    "dog",
+    "dogs",
+    "puppy"
+   ],
+   "need": [
+    "creature:dog"
+   ]
+  },
+  {
+   "words": [
+    "maze",
+    "mazes"
+   ],
+   "need": [
+    "set:maze_gate",
+    "set:maze_hall",
+    "set:maze_deadend",
+    "set:maze_exit",
+    "set:maze_aerial"
+   ]
+  },
+  {
+   "words": [
+    "gate",
+    "gates"
+   ],
+   "need": [
+    "set:maze_gate",
+    "prop:maze_door"
+   ]
+  },
+  {
+   "words": [
+    "gatekeeper",
+    "gatekeeper's"
+   ],
+   "need": [
+    "creature:gatekeeper"
+   ]
+  },
+  {
+   "words": [
+    "walls",
+    "wall"
+   ],
+   "need": [
+    "set:maze_gate",
+    "set:maze_hall",
+    "set:maze_deadend",
+    "set:maze_exit",
+    "set:maze_aerial",
+    "prop:maze_slab"
+   ]
+  },
+  {
+   "words": [
+    "statue"
+   ],
+   "need": [
+    "prop:statue_broken"
+   ]
+  },
+  {
+   "words": [
+    "puddle"
+   ],
+   "need": [
+    "prop:puddle"
+   ]
+  },
+  {
+   "words": [
+    "map",
+    "maps"
+   ],
+   "need": [
+    "held:map_paper",
+    "prop:map_pile",
+    "prop:map_stack",
+    "set:map_room"
+   ]
+  },
+  {
+   "words": [
+    "rocking"
+   ],
+   "need": [
+    "verb:rock_race",
+    "prop:rocking_chair"
+   ]
+  },
+  {
+   "words": [
+    "race"
+   ],
+   "need": [
+    "verb:rock_race",
+    "verb:run",
+    "prop:finish_ribbon"
+   ]
+  },
+  {
+   "words": [
+    "presents",
+    "present",
+    "gift",
+    "gifts"
+   ],
+   "need": [
+    "prop:presents",
+    "prop:present",
+    "prop:gift",
+    "held:present"
+   ]
+  },
+  {
+   "words": [
+    "snow",
+    "snowy"
+   ],
+   "need": [
+    "set:north_pole",
+    "set:snow_cabin",
+    "set:snow_house"
+   ]
+  }
+ ]
+}

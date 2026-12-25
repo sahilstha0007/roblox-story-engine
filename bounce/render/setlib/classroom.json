@@ -1,0 +1,10 @@
+{
+  "use": "J High classroom: wooden desks in rows, chalkboard, three tall windows with sunlight, teacher's desk, removable camera-side wall for interior shots",
+  "look": "hall",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-6, -2, 6, 10],
+  "regions": [[[-200, -200, 200, 200], "concrete"]],
+  "lanes": [[-200, 0.0, 200, 0.0]],
+  "spots": [[-4, 2, 90], [4, 2, -90]]
+}

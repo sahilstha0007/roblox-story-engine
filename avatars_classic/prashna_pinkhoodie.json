@@ -1,0 +1,33 @@
+{
+  "name": "prashna_pinkhoodie",
+  "role": "Prashna (pink hoodie)",
+  "height": 1.08,
+  "body_colors": {
+    "head": "#EFC9A8",
+    "torso": "#EFC9A8",
+    "left_arm": "#EFC9A8",
+    "right_arm": "#EFC9A8",
+    "left_leg": "#EFC9A8",
+    "right_leg": "#EFC9A8"
+  },
+  "face": "assets/generated/faces_classic/prashna.png",
+  "accessories": [
+    10154313766
+  ],
+  "outfit": {
+    "top": {
+      "style": "hoodie",
+      "color": "#D97A9C"
+    },
+    "bottom": {
+      "style": "jeans",
+      "color": "#23232E",
+      "shoes": "#F2F0EB",
+      "sole": "#D9D9D4"
+    }
+  },
+  "_note": "Built-only edits (lost on plain rebuild): legs widened x1.28/z1.22 shift +/-0.12 (long skirt flare); body.png texture-painted with white polka dots on dress (torso/skirt/sleeves), long skirt to y=-0.78, white flat shoes y<-0.88. Hair accessory Nora 10154313766 (test). Rebuild order: build -> widen legs -> texture paint -> render.",
+  "body_scale": {
+    "torso": 1.0
+  }
+}

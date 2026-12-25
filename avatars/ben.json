@@ -1,0 +1,28 @@
+{
+  "name": "ben",
+  "role": "classmate",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "outfit": {
+    "top": {
+      "style": "tee",
+      "color": "#FF8A1F"
+    },
+    "bottom": {
+      "style": "shorts",
+      "color": "#55595F",
+      "shoes": "#3B82F6"
+    }
+  },
+  "face": null,
+  "accessories": [
+    119537025570923
+  ]
+}

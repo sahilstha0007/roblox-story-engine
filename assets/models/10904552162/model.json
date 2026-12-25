@@ -1,0 +1,18 @@
+{
+ "id": 10904552162,
+ "name": "SnackVendingMachine",
+ "size_studs": [
+  3.356570197173596,
+  3.8668019771575928,
+  7.7335944969663615
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 2,
+  "wedges": 0,
+  "meshes": 3,
+  "unions": 0,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

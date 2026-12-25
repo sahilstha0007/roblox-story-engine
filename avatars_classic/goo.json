@@ -1,0 +1,35 @@
+{
+  "name": "goo",
+  "role": "Goo Kim - Lookism",
+  "height": 1.1,
+  "body_colors": {
+    "head": "#EBC09A",
+    "torso": "#EBC09A",
+    "left_arm": "#EBC09A",
+    "right_arm": "#EBC09A",
+    "left_leg": "#EBC09A",
+    "right_leg": "#EBC09A"
+  },
+  "face": "assets/generated/faces_classic/goo.png",
+  "accessories": [
+    139952763739095,
+    82104552249669
+  ],
+  "outfit": {
+    "top": {
+      "style": "shirt_tie",
+      "color": "#1E1A18",
+      "trim": "#12100E",
+      "inner": "#1E1A18",
+      "tie": "#1E1A18"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#14151A",
+      "shoes": "#F2F0EB",
+      "sole": "#C9C9C4"
+    }
+  },
+  "voice": "smooth, playful, slightly raspy mid-low male voice",
+  "_note": "Reference sheet: messy black fringe (Remy hair, lifted) with round glasses, dark shirt with gold floral pattern (painted), black trousers, white sneakers. Rebuild: faces -> lookism_cast_specs.py goo -> lookism_cast_paint.py goo -> lookism_cast_detail.py goo -> lookism_cast_proportions.py goo"
+}

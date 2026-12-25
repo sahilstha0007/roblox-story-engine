@@ -1,0 +1,34 @@
+{
+  "name": "mira",
+  "role": "Mira Kim - Lookism",
+  "height": 0.94,
+  "body_colors": {
+    "head": "#F3C6A5",
+    "torso": "#F3C6A5",
+    "left_arm": "#F3C6A5",
+    "right_arm": "#F3C6A5",
+    "left_leg": "#F3C6A5",
+    "right_leg": "#F3C6A5"
+  },
+  "face": "assets/generated/faces_classic/mira.png",
+  "accessories": [
+    10154313766
+  ],
+  "outfit": {
+    "top": {
+      "style": "shirt_tie",
+      "color": "#F4F2EE",
+      "trim": "#D8D3C8",
+      "inner": "#F4F2EE",
+      "tie": "#8E2430"
+    },
+    "bottom": {
+      "style": "skirt",
+      "color": "#232E52",
+      "shoes": "#1C1C22",
+      "sole": "#0D0D10"
+    }
+  },
+  "voice": "warm, bright female voice, a little teasing with Zack, gentle with others",
+  "_note": "Reference sheet: long straight dark brown hair (Nora hair), white blouse with dark red bow, navy pleated skirt, white knee socks, black shoes. Petite. Rebuild: faces -> lookism_cast_specs.py mira -> lookism_cast_paint.py mira -> lookism_cast_detail.py mira -> lookism_cast_proportions.py mira"
+}

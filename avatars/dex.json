@@ -1,0 +1,29 @@
+{
+  "name": "dex",
+  "role": "classmate",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "outfit": {
+    "top": {
+      "style": "jacket",
+      "color": "#DC2626",
+      "inner": "#111111"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#111827",
+      "shoes": "#FFFFFF"
+    }
+  },
+  "face": null,
+  "accessories": [
+    71242032892085
+  ]
+}

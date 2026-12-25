@@ -1,0 +1,18 @@
+{
+ "id": 11901972106,
+ "name": "Snowman",
+ "size_studs": [
+  6.664231300354004,
+  4.057411193847656,
+  8.38141443447436
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 0,
+  "wedges": 0,
+  "meshes": 10,
+  "unions": 0,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 2593148613,
+ "name": "Reindeer",
+ "size_studs": [
+  2.11456,
+  7.524185000000216,
+  5.996600000000399
+ ],
+ "textured": [
+  {
+   "index": 0,
+   "tex": "tex_329865098.png",
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "stats": {
+  "parts": 0,
+  "wedges": 0,
+  "meshes": 1,
+  "unions": 0,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

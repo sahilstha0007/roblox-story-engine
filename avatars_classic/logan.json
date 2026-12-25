@@ -1,0 +1,33 @@
+{
+  "name": "logan",
+  "role": "Logan Lee - Lookism",
+  "height": 1.05,
+  "body_colors": {
+    "head": "#E3AE84",
+    "torso": "#E3AE84",
+    "left_arm": "#E3AE84",
+    "right_arm": "#E3AE84",
+    "left_leg": "#E3AE84",
+    "right_leg": "#E3AE84"
+  },
+  "face": "assets/generated/faces_classic/logan.png",
+  "accessories": [
+    10376960504
+  ],
+  "outfit": {
+    "top": {
+      "style": "jacket",
+      "color": "#1A1B21",
+      "trim": "#0F1014",
+      "inner": "#F5F3EE"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#17181D",
+      "shoes": "#F2F0EB",
+      "sole": "#C9C9C4"
+    }
+  },
+  "voice": "raspy, mocking, mid-low male voice with a lazy sneer",
+  "_note": "Reference sheet: swept-back golden blonde hair (Messy Hair recoloured blonde), black jacket over white shirt, black trousers, white sneakers. Tall and broad. Rebuild: faces -> lookism_cast_specs.py logan -> lookism_cast_paint.py logan -> lookism_cast_detail.py logan -> lookism_cast_proportions.py logan"
+}

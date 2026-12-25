@@ -1,0 +1,10 @@
+{
+  "use": "inside the maze: a long stone hall with lanterns, corners left and right; walking, chases, the monster, hiding (night by default; look day / dusk too)",
+  "look": "night",
+  "surface": "grass",
+  "ambience": null,
+  "stage": [-8, -40, 8, 40],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

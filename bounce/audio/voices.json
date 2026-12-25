@@ -1,0 +1,22 @@
+{
+  "narrator":        {"edge": "en-US-AndrewNeural",     "rate": "+4%",  "pitch": "+0Hz",  "color": "#FDE047"},
+  "prashna_r15":     {"edge": "en-US-JennyNeural",      "rate": "+6%",  "pitch": "+8Hz",  "color": "#F9A8D4"},
+  "daniel_r15":      {"edge": "en-US-GuyNeural",        "rate": "-4%",  "pitch": "+10Hz", "color": "#93C5FD"},
+  "daniel_new_r15":  {"edge": "en-US-ChristopherNeural","rate": "+0%",  "pitch": "-4Hz",  "color": "#60A5FA"},
+  "logan_r15":       {"edge": "en-US-EricNeural",       "rate": "+4%",  "pitch": "-12Hz", "color": "#FCA5A5"},
+  "zack_r15":        {"edge": "en-US-SteffanNeural",    "rate": "+8%",  "pitch": "-6Hz",  "color": "#FDBA74"},
+  "mira_r15":        {"edge": "en-US-AriaNeural",       "rate": "+4%",  "pitch": "+6Hz",  "color": "#F9A8D4"},
+  "vasco_r15":       {"edge": "en-US-RogerNeural",      "rate": "-8%",  "pitch": "-16Hz", "color": "#CBD5E1"},
+  "gun_r15":         {"edge": "en-US-BrianNeural",      "rate": "-4%",  "pitch": "-14Hz", "color": "#A78BFA"},
+  "goo_r15":         {"edge": "en-US-JasonNeural",      "rate": "+8%",  "pitch": "+4Hz",  "color": "#FCD34D"},
+  "james_r15":       {"edge": "en-GB-RyanNeural",       "rate": "+2%",  "pitch": "+0Hz",  "color": "#FDE68A"},
+  "johan_r15":       {"edge": "en-US-DavisNeural",      "rate": "-2%",  "pitch": "+2Hz",  "color": "#F472B6"},
+  "jake_r15":        {"edge": "en-US-TonyNeural",       "rate": "+2%",  "pitch": "-8Hz",  "color": "#94A3B8"},
+  "mrs_park_r15":    {"edge": "en-US-MichelleNeural",   "rate": "-4%",  "pitch": "+4Hz",  "color": "#FED7AA"},
+  "hyeji_r15":       {"edge": "en-US-AvaNeural",        "rate": "+6%",  "pitch": "+2Hz",  "color": "#F87171"},
+  "mae_r15":         {"edge": "en-US-EmmaNeural",       "rate": "+4%",  "pitch": "+6Hz",  "color": "#FDE047"},
+  "beom_r15":        {"edge": "en-US-BrandonNeural",    "rate": "+0%",  "pitch": "+4Hz",  "color": "#86EFAC"},
+  "soojin_r15":      {"edge": "en-US-AnaNeural",        "rate": "+2%",  "pitch": "+8Hz",  "color": "#C4B5FD"},
+  "prashna_np":      {"edge": "ne-NP-HemkalaNeural",    "rate": "+2%",  "pitch": "+4Hz",  "color": "#F9A8D4"},
+  "narrator_np":     {"edge": "ne-NP-SagarNeural",      "rate": "+0%",  "pitch": "-2Hz",  "color": "#FDE047"}
+}

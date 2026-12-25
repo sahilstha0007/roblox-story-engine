@@ -1,0 +1,41 @@
+{
+  "name": "beom_r15",
+  "rig_type": "R15",
+  "gender": "male",
+  "preset": "slim_nerd",
+  "jaw_style": "v_jaw",
+  "hair_style": "tidy_part",
+  "total_height": 4.7248,
+  "eye_height": 4.1308,
+  "hip_height": 1.9108,
+  "foot_min_z": 0.0,
+  "root_offset_z": 1.91075,
+  "expressions": [
+    "neutral",
+    "blink",
+    "happy",
+    "smirk",
+    "angry",
+    "shocked",
+    "sad",
+    "talking_a",
+    "talking_o"
+  ],
+  "joints": [
+    "LowerTorso",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot"
+  ]
+}

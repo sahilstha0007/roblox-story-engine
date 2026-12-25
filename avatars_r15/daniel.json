@@ -1,0 +1,130 @@
+{
+  "id": "daniel",
+  "engine_name": "daniel_r15",
+  "display_name": "Daniel Park (original body)",
+  "rig": "R15",
+  "age": 17,
+  "age_note": "teen / high-school story age; exact DOB not published",
+  "role_r6": "Daniel Park (original body) - Lookism",
+  "engine_build": {
+    "height_r15": 0.89,
+    "height_r6_classic": 0.92,
+    "preset": "chubby",
+    "gender_cast": "male",
+    "mesh_factors": {
+      "width": 1.08,
+      "depth": 1.12,
+      "head_scale": 1.04,
+      "shoulder": 0.96,
+      "waist": 1.08,
+      "hip_scale": 1.04,
+      "thigh_scale": 1.0,
+      "arm_bulk": 1.02,
+      "leg_bulk": 1.04,
+      "belly": 0.3,
+      "jaw_style": "chubby"
+    },
+    "skin": "#E8B58C",
+    "shoes": "#F2F0EB",
+    "hair_style": "messy_bowl",
+    "hair_color": "#1D1B1A",
+    "outfit_spec": {
+      "collar": true,
+      "glasses": "round",
+      "shoes_3d": true
+    },
+    "note": "height/preset/mesh factors are the town-engine convention (1.0 = kid); they are NOT Roblox HeightScale values"
+  },
+  "requested_roblox_scales_studio_only": {
+    "HeightScale": 0.82,
+    "WidthScale": 1.0,
+    "HeadScale": 1.0,
+    "BodyTypeScale": 0.9,
+    "ProportionScale": 0.2,
+    "_source": "user_spec"
+  },
+  "roblox_game_settings_unlock_for_this_character": [
+    "HeightScale min must unlock below 0.90 (this character: 0.82)"
+  ],
+  "body_colors": {
+    "head": "#E8B58C",
+    "torso": "#E8B58C",
+    "left_arm": "#E8B58C",
+    "right_arm": "#E8B58C",
+    "left_leg": "#E8B58C",
+    "right_leg": "#E8B58C"
+  },
+  "face": {
+    "style": "small tired narrow eyes, thin sharp brows, small nose, sad/timid soft round mouth (neutral expression pack)",
+    "expression_pack_files": [
+      "limb_head.png (neutral)",
+      "limb_head_blink.png",
+      "limb_head_happy.png",
+      "limb_head_smirk.png",
+      "limb_head_angry.png",
+      "limb_head_shocked.png",
+      "limb_head_sad.png",
+      "limb_head_talking_a.png",
+      "limb_head_talking_o.png"
+    ]
+  },
+  "hair_accessory": {
+    "engine_hair_style": "messy_bowl",
+    "engine_hair_color": "#1D1B1A",
+    "r6_catalog_ids_cached": [
+      139952763739095,
+      82104552249669
+    ],
+    "note": "R15 hair is a sculpted engine mesh (r15_hair_styles.py); the listed IDs are the R6 source accessories only -- do not use them as R15 catalog slots"
+  },
+  "accessories_by_slot": {
+    "hair": "messy_bowl sculpted hair (engine), black #1D1B1A",
+    "face": "round glasses (3D engine accessory, outfit_spec.glasses=round)",
+    "neck": "none -- open collar",
+    "shoulder": "TODO shoulder/back: old single-strap backpack (scene prop exists, no worn accessory)",
+    "front": "none",
+    "back": "TODO backpack body (see shoulder)",
+    "waist": "belt painted on torso texture"
+  },
+  "clothing": {
+    "description": "oversized wrinkled white school shirt (painted white torso + short sleeves), loose dark trousers, scuffed white sneakers (#F2F0EB)",
+    "engine_equivalent": "3D garment shells (r15_clothes.py outfit_spec) + painted body textures; no layered-clothing catalog slots in this engine"
+  },
+  "shoes": "#F2F0EB",
+  "marks": [
+    {
+      "mark": "bruise, left cheek",
+      "implementation": "painted on face texture -- lookism_r15_paint.py persistent detail, translucent purple ellipse (viewer-left)"
+    },
+    {
+      "mark": "scraped knuckles",
+      "implementation": "painted on hand texture -- short reddish dashes in knuckle band"
+    }
+  ],
+  "animation": {
+    "requested_style": "slouched idle, shuffling walk, shoulders hunched; run: short hurried shuffle",
+    "engine_status": "staging/pose note only in this engine -- no per-character idle/walk/run clip asset exists; renderer uses generic locomotion + bounce/moves poses. TODO only if a hero close-up needs a custom retargeted clip."
+  },
+  "voice": {
+    "profile": "soft, slightly high, hesitant, stammers when nervous",
+    "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+  },
+  "personality": "Timid and apologetic; reads everyone else's mood before his own.",
+  "canonical_flags": [
+    "Canon early Daniel: bowl cut + round glasses (glasses were not in your spec -- added)",
+    "Post-diet original body later looks almost like the second body; this build is the early chubby body"
+  ],
+  "conflicts_rule_wins": [
+    "requested id ben NOT used -- ben is bundled cast (rule wins); engine id is daniel",
+    "HeightScale 0.82 is Roblox-Studio only; engine height is 0.89 (1.0=kid convention)"
+  ],
+  "todo": [
+    "TODO backpack: source/make a single-strap backpack mesh or use scene prop; no catalog ID assigned"
+  ],
+  "files": {
+    "r6_spec": "avatars_classic/daniel.json",
+    "built_r15": "assets/avatars_r15/daniel_r15/",
+    "face_r6_256": "assets/generated/faces_classic/daniel.png",
+    "face_1024": "assets/generated/faces/daniel.png"
+  }
+}

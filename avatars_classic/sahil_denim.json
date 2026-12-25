@@ -1,0 +1,20 @@
+{
+  "name": "sahil_denim",
+  "role": "Sahil",
+  "height": 1.12,
+  "body_colors": {
+    "head": "#F0BE97",
+    "torso": "#F0BE97",
+    "left_arm": "#F0BE97",
+    "right_arm": "#F0BE97",
+    "left_leg": "#F0BE97",
+    "right_leg": "#F0BE97"
+  },
+  "face": "assets/generated/faces_classic/sahil.png",
+  "accessories": [
+    139952763739095
+  ],
+  "shirt": 109463444481140,
+  "pants": 7718540287,
+  "_note": "Built-only edits (lost on plain rebuild): (1) Remy hair 139952763739095 fringe lifted: front verts z<-0.55,y<0.45 raised up to +0.38, crown above y=0.95 flattened x0.70. (2) Legs widened x1.15/z1.12 shift +/-0.10. (3) body.png henley buttons/placket/white hem painted after build."
+}

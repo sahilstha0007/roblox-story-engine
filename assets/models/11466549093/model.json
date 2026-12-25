@@ -1,0 +1,18 @@
+{
+ "id": 11466549093,
+ "name": "Christmas Hedge Arch",
+ "size_studs": [
+  3.6452901363372803,
+  17.386080411253488,
+  18.73311426494797
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 176,
+  "wedges": 0,
+  "meshes": 0,
+  "unions": 2,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

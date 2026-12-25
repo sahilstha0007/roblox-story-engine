@@ -1,0 +1,20 @@
+{
+  "name": "principal",
+  "role": "principal",
+  "height": 1.25,
+  "body_colors": {
+    "head": "#A9714B",
+    "torso": "#A9714B",
+    "left_arm": "#A9714B",
+    "right_arm": "#A9714B",
+    "left_leg": "#A9714B",
+    "right_leg": "#A9714B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    15280099803,
+    86095903432829
+  ],
+  "shirt": 11871465972,
+  "pants": 5330985959
+}

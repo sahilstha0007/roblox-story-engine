@@ -1,0 +1,34 @@
+{
+  "name": "mae",
+  "role": "Mae Kim - Lookism (bully's follower)",
+  "height": 0.96,
+  "body_colors": {
+    "head": "#F0C8A8",
+    "torso": "#F0C8A8",
+    "left_arm": "#F0C8A8",
+    "right_arm": "#F0C8A8",
+    "left_leg": "#F0C8A8",
+    "right_leg": "#F0C8A8"
+  },
+  "face": "assets/generated/faces_classic/mae.png",
+  "accessories": [
+    5645317235
+  ],
+  "outfit": {
+    "top": {
+      "style": "shirt_tie",
+      "color": "#F4F2EE",
+      "trim": "#D8D3C8",
+      "inner": "#F4F2EE",
+      "tie": "#A32632"
+    },
+    "bottom": {
+      "style": "skirt",
+      "color": "#232E52",
+      "shoes": "#1C1C22",
+      "sole": "#0D0D10"
+    }
+  },
+  "voice": "nasal, laughing, mid-pitch female voice",
+  "_note": "Reference sheet: long wavy platinum blonde hair (Sam hair recoloured pale blonde), white shirt with red necktie, navy pleated skirt, white knee socks, black shoes. Rebuild: faces -> lookism_cast_specs.py mae -> lookism_cast_paint.py mae -> lookism_cast_detail.py mae -> lookism_cast_proportions.py mae"
+}

@@ -1,0 +1,10 @@
+{
+  "use": "the Runners' map room: a desk covered in paper maps, maps pinned on every wall, stacks of maps to the ceiling (drawing maps, planning)",
+  "look": "room",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [-10, -8, 10, 8],
+  "regions": [],
+  "lanes": [],
+  "spots": []
+}

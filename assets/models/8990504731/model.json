@@ -1,0 +1,18 @@
+{
+ "id": 8990504731,
+ "name": "Main House",
+ "size_studs": [
+  51.739199727934135,
+  61.203271309524766,
+  21.387083605553425
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 1445,
+  "wedges": 322,
+  "meshes": 0,
+  "unions": 56,
+  "skipped": 29,
+  "mesh_fail": 0
+ }
+}

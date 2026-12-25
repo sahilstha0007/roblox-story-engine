@@ -1,0 +1,18 @@
+{
+ "id": 1353190583,
+ "name": "Flower Bush",
+ "size_studs": [
+  10.338978929358063,
+  11.107769919488135,
+  9.11480447337375
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 0,
+  "wedges": 0,
+  "meshes": 7,
+  "unions": 0,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

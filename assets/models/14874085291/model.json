@@ -1,0 +1,18 @@
+{
+ "id": 14874085291,
+ "name": "Park Bench",
+ "size_studs": [
+  7.324419069215537,
+  7.32496838562173,
+  4.536468029022217
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 0,
+  "wedges": 0,
+  "meshes": 0,
+  "unions": 10,
+  "skipped": 2,
+  "mesh_fail": 0
+ }
+}

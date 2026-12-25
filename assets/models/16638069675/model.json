@@ -1,0 +1,18 @@
+{
+ "id": 16638069675,
+ "name": "Christmas Tree",
+ "size_studs": [
+  23.29499113276222,
+  23.687026534956203,
+  42.020806837047125
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 171,
+  "wedges": 0,
+  "meshes": 1,
+  "unions": 1,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

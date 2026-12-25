@@ -1,0 +1,10 @@
+{
+  "use": "Basantapur Durbar Square: brick-paved plaza, 3-tiered Newari pagoda temple, Hanuman Dhoka brick palace, shrine pavilion, golden-hour lighting",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-24, -4, 24, 6],
+  "regions": [[[-200, -40, 200, 40], "concrete"]],
+  "lanes": [[-40, 0.0, 40, 0.0]],
+  "spots": [[-14, 0, 90], [14, 0, -90]]
+}

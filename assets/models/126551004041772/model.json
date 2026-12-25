@@ -1,0 +1,18 @@
+{
+ "id": 126551004041772,
+ "name": "Santa Sleigh",
+ "size_studs": [
+  9.381213592052433,
+  19.239286422729492,
+  7.86055326461792
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 0,
+  "wedges": 0,
+  "meshes": 23,
+  "unions": 0,
+  "skipped": 9,
+  "mesh_fail": 0
+ }
+}

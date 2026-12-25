@@ -1,0 +1,18 @@
+{
+ "id": 9523877223,
+ "name": "Park Trash Can",
+ "size_studs": [
+  2.700000047683716,
+  2.700000047683716,
+  3.4521526098251343
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 0,
+  "wedges": 0,
+  "meshes": 3,
+  "unions": 0,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

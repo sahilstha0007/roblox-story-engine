@@ -1,0 +1,96 @@
+name: Join video from workflow runs
+on:
+  workflow_dispatch:
+    inputs:
+      clip:
+        required: true
+        default: "lookism_ch1"
+      run1:
+        description: "First workflow run ID (contains voice and parts)"
+        required: true
+      run2:
+        description: "Optional second workflow run ID (contains extra/split parts)"
+        required: false
+        default: ""
+permissions:
+  contents: read
+  actions: read
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: "pip" }
+      - name: Install tools
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+      - name: Make settings
+        run: |
+          cp -n settings.example.json settings.json || true
+          python -c "import json; c=json.load(open('settings.json')); c['render_jobs']=1; json.dump(c,open('settings.json','w'),indent=2)"
+      - name: Download artifacts from runs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CLIP: ${{ inputs.clip }}
+          RUN1: ${{ inputs.run1 }}
+          RUN2: ${{ inputs.run2 }}
+        run: |
+          mkdir -p /tmp/dl "bounce/clips/$CLIP/segs"
+          gh run download "$RUN1" -p "part-${CLIP}-*" -p "voice-${CLIP}" -D /tmp/dl
+          if [ -n "$RUN2" ]; then
+            gh run download "$RUN2" -p "part-${CLIP}-*" -D /tmp/dl
+          fi
+          ls -la /tmp/dl
+          python - <<'PY'
+          import os, re, shutil, glob
+          clip = "bounce/clips/${{ inputs.clip }}"
+          base = os.path.join(clip, "segs")
+          vd = "/tmp/dl/voice-${{ inputs.clip }}"
+          if os.path.isdir(vd):
+              for root, _, files in os.walk(vd):
+                  for fn in files:
+                      rel = os.path.relpath(os.path.join(root, fn), vd)
+                      dst = os.path.join(clip, rel)
+                      os.makedirs(os.path.dirname(dst), exist_ok=True)
+                      shutil.copy2(os.path.join(root, fn), dst)
+          for d in sorted(glob.glob("/tmp/dl/part-*")):
+              if not os.path.isdir(d):
+                  continue
+              name = os.path.basename(d)
+              m = re.match(r"part-.+-(\d+)([a-z]?)$", name)
+              if not m:
+                  continue
+              seg = m.group(1)
+              dst = os.path.join(base, seg)
+              os.makedirs(os.path.join(dst, "frames"), exist_ok=True)
+              for item in os.listdir(d):
+                  src = os.path.join(d, item)
+                  dd = os.path.join(dst, item)
+                  if item == "frames" and os.path.isdir(src):
+                      for fn in os.listdir(src):
+                          shutil.copy2(os.path.join(src, fn), os.path.join(dst, "frames", fn))
+                  elif os.path.isdir(dd):
+                      shutil.rmtree(dd)
+                      shutil.move(src, dd)
+                  elif os.path.exists(dd):
+                      os.remove(dd)
+                      shutil.move(src, dd)
+                  else:
+                      shutil.move(src, dd)
+              print("merged", name, "->", dst, len(os.listdir(os.path.join(dst, "frames"))), "frames")
+          PY
+      - name: Join and post-process
+        run: |
+          CLIP="${{ inputs.clip }}"
+          python make_video.py post "$CLIP"
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,avg_frame_rate -of default=noprint_wrappers=1 "bounce/clips/$CLIP/out.mp4"
+      - name: Upload final video
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.clip }}-video
+          path: bounce/clips/${{ inputs.clip }}/out.mp4
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,260 @@
+name: Render Episode
+
+# Pipeline B (R15 episodes/*.json) — ALL Blender rendering happens here on GitHub Actions.
+# prep job: TTS + bake + 1-based chunk manifest (no Blender)
+# render jobs: Blender 5.0.1 per chunk (1-based --frames), parallel matrix
+# join job: merge frames/metas, mux audio/captions, QA report + pixel verification (no Blender)
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode JSON (e.g. episodes/test_manhwa_ep.json)"
+        required: true
+        default: "episodes/test_manhwa_ep.json"
+        type: string
+      quality:
+        description: "Render quality"
+        required: false
+        default: "preview"
+        type: choice
+        options: ["preview", "final"]
+      res:
+        description: "Override resolution, e.g. 540x960 (empty = quality default)"
+        required: false
+        default: ""
+        type: string
+      samples:
+        description: "Override samples (empty = quality default)"
+        required: false
+        default: ""
+        type: string
+      outlines:
+        description: "Manhwa outline/cel pass"
+        required: false
+        default: true
+        type: boolean
+      chunk_frames:
+        description: "Frames per matrix chunk"
+        required: false
+        default: "20"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  prep-blender:
+    name: Fetch Blender 5.0.1 (once)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Download Blender tarball (mirrors, retry)
+        run: |
+          set -e
+          URLs="https://download.blender.org/release/Blender5.0/blender-5.0.1-linux-x64.tar.xz https://mirror.clarkson.edu/blender/release/Blender5.0/blender-5.0.1-linux-x64.tar.xz https://ftp.halifax.rwth-aachen.de/blender/release/Blender5.0/blender-5.0.1-linux-x64.tar.xz"
+          ok=""
+          for u in $URLs; do
+            for i in 1 2 3; do curl -L --fail --retry 2 --retry-delay 5 -A "Mozilla/5.0" -o "$HOME/blender.tar.xz" "$u" && { ok=1; break; } || sleep 5; done
+            [ -n "$ok" ] && break
+          done
+          [ -n "$ok" ] || { echo "Blender download failed"; exit 1; }
+          ls -lh "$HOME/blender.tar.xz"
+      - name: Upload Blender artifact (1-day retention)
+        uses: actions/upload-artifact@v4
+        with:
+          name: blender-5.0.1
+          path: ~/blender.tar.xz
+          retention-days: 1
+          overwrite: true
+
+  prep:
+    name: Prep (TTS + bake + manifest)
+    needs: prep-blender
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+      clip: ${{ steps.episode.outputs.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Install deps
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg libegl1 libgl1
+          pip install -r requirements.txt
+      - name: Episode name
+        id: episode
+        env:
+          EPISODE: ${{ inputs.episode }}
+        run: |
+          NAME=$(basename "$EPISODE" .json)
+          echo "name=$NAME" >> "$GITHUB_OUTPUT"
+          echo "clip=$NAME"
+      - name: Prep-only (TTS, lip sync, bake, manifest — no Blender)
+        env:
+          EPISODE: ${{ inputs.episode }}
+          QUALITY: ${{ inputs.quality }}
+          RES: ${{ inputs.res }}
+          SAMPLES: ${{ inputs.samples }}
+          OUTLINES: ${{ inputs.outlines && 'on' || 'off' }}
+          CHUNK_FRAMES: ${{ inputs.chunk_frames }}
+        run: |
+          set -e
+          CMD=(python3 bounce/tools/make_episode.py "$EPISODE" --prep-only --quality "$QUALITY" --chunk-frames "$CHUNK_FRAMES" --outlines "$OUTLINES")
+          [ -n "$RES" ] && CMD+=(--res "$RES")
+          [ -n "$SAMPLES" ] && CMD+=(--samples "$SAMPLES")
+          "${CMD[@]}"
+      - name: Build chunk matrix (1-based)
+        id: matrix
+        env:
+          CLIP: ${{ steps.episode.outputs.name }}
+        run: |
+          python3 - << 'PYEOF'
+          import json, os
+          clip = os.environ["CLIP"]
+          man = json.load(open(f"bounce/clips/{clip}/chunk_manifest.json"))
+          shared = {
+              "res": man["res"], "samples": man["samples"], "quality": man["quality"],
+              "style": man["style"], "tod": man["tod"], "outlines": man["outlines"],
+              "shutter": man.get("shutter", 0.18), "dof": man.get("dof", 2.8),
+          }
+          include = []
+          for c in man["chunks"]:
+              include.append({**shared, "chunk": c["chunk"], "f0": c["f0"], "f1": c["f1"]})
+          print(f"matrix chunks={len(include)} res={shared['res']} style={shared['style']}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps({"include": include}) + "\n")
+          PYEOF
+      - name: Upload prep artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: prep-${{ steps.episode.outputs.name }}
+          path: |
+            bounce/clips/${{ steps.episode.outputs.name }}/scene.json
+            bounce/clips/${{ steps.episode.outputs.name }}/chunk_manifest.json
+            bounce/clips/${{ steps.episode.outputs.name }}/intro_card.png
+            bounce/clips/${{ steps.episode.outputs.name }}/timings.json
+            bounce/clips/${{ steps.episode.outputs.name }}/audio/
+          retention-days: 1
+          if-no-files-found: warn
+
+  render:
+    name: Render ${{ matrix.chunk }}
+    needs: [prep, prep-blender]
+    if: ${{ needs.prep.outputs.matrix != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix: ${{ fromJSON(needs.prep.outputs.matrix) }}
+      max-parallel: 12
+      fail-fast: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Blender
+        uses: actions/download-artifact@v4
+        with:
+          name: blender-5.0.1
+          path: ~/blender-dl
+      - name: Extract Blender
+        run: |
+          set -e
+          mkdir -p "$HOME/blender"
+          tar -xJf "$HOME/blender-dl/blender.tar.xz" -C "$HOME/blender" --strip-components=1
+          "$HOME/blender/blender" --version | head -2
+      - name: Download prep artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: prep-${{ needs.prep.outputs.clip }}
+          path: bounce/clips/${{ needs.prep.outputs.clip }}/
+      - name: Render chunk ${{ matrix.chunk }} (frames ${{ matrix.f0 }}-${{ matrix.f1 }})
+        env:
+          CLIP: ${{ needs.prep.outputs.clip }}
+          CHUNK: ${{ matrix.chunk }}
+        run: |
+          set -e
+          mkdir -p "bounce/clips/$CLIP/chunks/$CHUNK/frames"
+          "$HOME/blender/blender" -b --python bounce/render/blender_render.py -- \
+            "bounce/clips/$CLIP/scene.json" "bounce/clips/$CLIP/chunks/$CHUNK/frames" \
+            --res ${{ matrix.res }} --samples ${{ matrix.samples }} \
+            --quality ${{ matrix.quality }} --style ${{ matrix.style }} \
+            --tod ${{ matrix.tod }} --shutter ${{ matrix.shutter }} --dof ${{ matrix.dof }} \
+            --frames ${{ matrix.f0 }}-${{ matrix.f1 }} --outlines ${{ matrix.outlines }}
+          ls "bounce/clips/$CLIP/chunks/$CHUNK/frames" | head -5
+          ls "bounce/clips/$CLIP/chunks/$CHUNK/frames" | wc -l
+      - name: Rename per-chunk scene_meta
+        env:
+          CLIP: ${{ needs.prep.outputs.clip }}
+          CHUNK: ${{ matrix.chunk }}
+        run: |
+          cd "bounce/clips/$CLIP/chunks/$CHUNK"
+          if [ -f scene_meta.json ]; then mv scene_meta.json "scene_meta_${CHUNK}.json"; fi
+          ls -la
+      - name: Upload chunk frames + meta
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: bounce/clips/${{ needs.prep.outputs.clip }}/chunks/${{ matrix.chunk }}/
+          retention-days: 1
+          if-no-files-found: error
+
+  join:
+    name: Join, mux & QA (no Blender)
+    needs: [prep, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Install deps
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+      - name: Download prep artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: prep-${{ needs.prep.outputs.clip }}
+          path: bounce/clips/${{ needs.prep.outputs.clip }}/
+      - name: Download chunk artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: bounce/clips/${{ needs.prep.outputs.clip }}/chunks/
+      - name: Join-only (merge, encode, mix, captions)
+        env:
+          EPISODE: ${{ inputs.episode }}
+          QUALITY: ${{ inputs.quality }}
+          RES: ${{ inputs.res }}
+          OUTLINES: ${{ inputs.outlines && 'on' || 'off' }}
+        run: |
+          set -e
+          CMD=(python3 bounce/tools/make_episode.py "$EPISODE" --join-only --quality "$QUALITY" --outlines "$OUTLINES")
+          [ -n "$RES" ] && CMD+=(--res "$RES")
+          "${CMD[@]}"
+      - name: Pixel verification
+        env:
+          CLIP: ${{ needs.prep.outputs.clip }}
+        run: python3 tools/verify_ep_pixels.py "bounce/clips/$CLIP"
+      - name: Upload final artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-${{ needs.prep.outputs.clip }}
+          path: |
+            bounce/clips/${{ needs.prep.outputs.clip }}/out.mp4
+            bounce/clips/${{ needs.prep.outputs.clip }}/scene_meta.json
+            bounce/clips/${{ needs.prep.outputs.clip }}/captions.ass
+            bounce/clips/${{ needs.prep.outputs.clip }}/captions.json
+            bounce/clips/${{ needs.prep.outputs.clip }}/intro_card.png
+            bounce/out/reports/${{ needs.prep.outputs.clip }}_report.json
+            bounce/out/reports/${{ needs.prep.outputs.clip }}_report.md
+            bounce/out/reports/${{ needs.prep.outputs.clip }}_report.html
+            bounce/out/reports/${{ needs.prep.outputs.clip }}_strip.jpg
+          if-no-files-found: warn

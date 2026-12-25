@@ -1,0 +1,18 @@
+{
+ "id": 8881398029,
+ "name": "Small House",
+ "size_studs": [
+  31.99999237060547,
+  20.10792000624358,
+  18.03450436989084
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 161,
+  "wedges": 4,
+  "meshes": 0,
+  "unions": 0,
+  "skipped": 2,
+  "mesh_fail": 0
+ }
+}

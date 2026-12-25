@@ -1,0 +1,32 @@
+{
+  "name": "mrs_park",
+  "role": "Mrs. Park (Daniel's mother) - Lookism",
+  "height": 1.1,
+  "body_colors": {
+    "head": "#E7B58E",
+    "torso": "#E7B58E",
+    "left_arm": "#E7B58E",
+    "right_arm": "#E7B58E",
+    "left_leg": "#E7B58E",
+    "right_leg": "#E7B58E"
+  },
+  "face": "assets/generated/faces_classic/mrs_park.png",
+  "accessories": [
+    14770789212
+  ],
+  "outfit": {
+    "top": {
+      "style": "sweater",
+      "color": "#D8C4A2",
+      "trim": "#BFA988"
+    },
+    "bottom": {
+      "style": "skirt",
+      "color": "#F4EFE6",
+      "shoes": "#F2F0EB",
+      "sole": "#D9D9D4"
+    }
+  },
+  "voice": "warm, soft, motherly, slightly shaky when worried",
+  "_note": "Reference sheet: brown wavy shoulder-length hair (Mom hair), beige cardigan over a white floral dress (pink blossoms painted), white shoes. Short and wide, smiling closed eyes. Rebuild: faces -> lookism_cast_specs.py mrs_park -> lookism_cast_paint.py mrs_park -> lookism_cast_detail.py mrs_park -> lookism_cast_proportions.py mrs_park"
+}

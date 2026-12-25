@@ -1,0 +1,10 @@
+{
+  "use": "J High School (Lookism): concrete/brick Korean high school building, J HIGH SCHOOL entrance gate, paved courtyard, crosswalk, streetlamps, enclosed urban perimeter",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-26, -4, 26, 8],
+  "regions": [[[-200, -40, 200, 40], "concrete"]],
+  "lanes": [[-40, 0.0, 40, 0.0]],
+  "spots": [[-16, 0, 90], [16, 0, -90]]
+}

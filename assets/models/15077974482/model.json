@@ -1,0 +1,18 @@
+{
+ "id": 15077974482,
+ "name": "StreetLamp_A",
+ "size_studs": [
+  1.9376457060930647,
+  5.167907972835053,
+  21.07140828647808
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 0,
+  "wedges": 0,
+  "meshes": 3,
+  "unions": 0,
+  "skipped": 1,
+  "mesh_fail": 0
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ivy",
+  "role": "classmate (girl)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    12596049503
+  ],
+  "shirt": 10837896774,
+  "pants": 4158128641
+}

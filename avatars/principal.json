@@ -1,0 +1,31 @@
+{
+  "name": "principal",
+  "role": "principal",
+  "height": 1.25,
+  "body_colors": {
+    "head": "#A9714B",
+    "torso": "#A9714B",
+    "left_arm": "#A9714B",
+    "right_arm": "#A9714B",
+    "left_leg": "#A9714B",
+    "right_leg": "#A9714B"
+  },
+  "outfit": {
+    "top": {
+      "style": "suit",
+      "color": "#23272F",
+      "inner": "#FFFFFF",
+      "tie": "#1F6FEB"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#23272F",
+      "shoes": "#111111"
+    }
+  },
+  "face": null,
+  "accessories": [
+    15280099803,
+    86095903432829
+  ]
+}

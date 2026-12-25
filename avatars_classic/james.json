@@ -1,0 +1,34 @@
+{
+  "name": "james",
+  "role": "James Lee - Lookism",
+  "height": 1.12,
+  "body_colors": {
+    "head": "#EBC19C",
+    "torso": "#EBC19C",
+    "left_arm": "#EBC19C",
+    "right_arm": "#EBC19C",
+    "left_leg": "#EBC19C",
+    "right_leg": "#EBC19C"
+  },
+  "face": "assets/generated/faces_classic/james.png",
+  "accessories": [
+    63690008
+  ],
+  "outfit": {
+    "top": {
+      "style": "suit",
+      "color": "#15161C",
+      "trim": "#0C0D11",
+      "inner": "#F6F4EF",
+      "tie": "#101116"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#15161C",
+      "shoes": "#F2F0EB",
+      "sole": "#C9C9C4"
+    }
+  },
+  "voice": "smooth, low, measured, calm and analytical",
+  "_note": "Reference sheet: swept-back pale blonde hair (Dad Pal hair recoloured blonde), black tailored suit, white shirt, black tie, black trousers, white sneakers. Rebuild: faces -> lookism_cast_specs.py james -> lookism_cast_paint.py james -> lookism_cast_detail.py james -> lookism_cast_proportions.py james"
+}

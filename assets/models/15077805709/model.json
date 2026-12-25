@@ -1,0 +1,18 @@
+{
+ "id": 15077805709,
+ "name": "Bookshelf",
+ "size_studs": [
+  6.000018706929609,
+  2.189931344692326,
+  9.00000000874229
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 48,
+  "wedges": 0,
+  "meshes": 0,
+  "unions": 42,
+  "skipped": 0,
+  "mesh_fail": 0
+ }
+}

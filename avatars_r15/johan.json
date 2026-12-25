@@ -1,0 +1,127 @@
+{
+  "id": "johan",
+  "engine_name": "johan_r15",
+  "display_name": "Johan Seong",
+  "rig": "R15",
+  "age": 17,
+  "age_note": "teen, God Dog era story age; later taller/heavier post-surgery era differs",
+  "role_r6": "Johan Seong - Lookism",
+  "engine_build": {
+    "height_r15": 1.02,
+    "height_r6_classic": 1.04,
+    "preset": "model_athletic",
+    "gender_cast": "male",
+    "mesh_factors": {
+      "width": 1.0,
+      "depth": 0.99,
+      "head_scale": 1.02,
+      "shoulder": 1.16,
+      "waist": 0.88,
+      "hip_scale": 0.85,
+      "thigh_scale": 0.88,
+      "arm_bulk": 1.04,
+      "leg_bulk": 0.96,
+      "belly": 0.0,
+      "jaw_style": "v_jaw"
+    },
+    "skin": "#F2C4A2",
+    "shoes": "#1C1C22",
+    "hair_style": "shaggy_brown",
+    "hair_color": "#6E4934",
+    "outfit_spec": {
+      "top_style": "open_jacket",
+      "jacket_color": "#1F2128",
+      "collar": true,
+      "long_sleeves": true,
+      "shoes_3d": true
+    },
+    "note": "height/preset/mesh factors are the town-engine convention (1.0 = kid); they are NOT Roblox HeightScale values"
+  },
+  "requested_roblox_scales_studio_only": {
+    "HeightScale": 0.94,
+    "WidthScale": 0.85,
+    "HeadScale": 1.0,
+    "BodyTypeScale": 0.3,
+    "ProportionScale": 0.7,
+    "_source": "user_spec Height/Width/BodyType; Head/Proportion proposed_from_build"
+  },
+  "roblox_game_settings_unlock_for_this_character": [
+    "WidthScale outside default 0.90-1.05 (this character: 0.85)"
+  ],
+  "body_colors": {
+    "head": "#F2C4A2",
+    "torso": "#F2C4A2",
+    "left_arm": "#F2C4A2",
+    "right_arm": "#F2C4A2",
+    "left_leg": "#F2C4A2",
+    "right_leg": "#F2C4A2"
+  },
+  "face": {
+    "style": "sleepy soft eyes, gentle small smile, hair over eyes in your spec (engine fringe is lifted so eyes read -- see conflicts)",
+    "expression_pack_files": [
+      "limb_head.png (neutral)",
+      "limb_head_blink.png",
+      "limb_head_happy.png",
+      "limb_head_smirk.png",
+      "limb_head_angry.png",
+      "limb_head_shocked.png",
+      "limb_head_sad.png",
+      "limb_head_talking_a.png",
+      "limb_head_talking_o.png"
+    ]
+  },
+  "hair_accessory": {
+    "engine_hair_style": "shaggy_brown",
+    "engine_hair_color": "#6E4934",
+    "r6_catalog_ids_cached": [
+      139952763739095
+    ],
+    "note": "R15 hair is a sculpted engine mesh (r15_hair_styles.py); the listed IDs are the R6 source accessories only -- do not use them as R15 catalog slots"
+  },
+  "accessories_by_slot": {
+    "hair": "ENGINE: shaggy_brown sculpted hair, brown #6E4934, loose over brow. YOUR spec: pastel pink covering eyes -- NOT built (that is James/DG pink)",
+    "face": "none in engine build; post-surgery glasses era = TODO",
+    "neck": "none -- open collar",
+    "shoulder": "none",
+    "front": "none",
+    "back": "none",
+    "waist": "belt painted"
+  },
+  "clothing": {
+    "description": "ENGINE: pale/grey-white button-up paint + open dark jacket shell, black trousers. YOUR spec: pale grey untucked button-up, black trousers -- shirt colour close, jacket is the difference",
+    "engine_equivalent": "3D garment shells (r15_clothes.py outfit_spec) + painted body textures; no layered-clothing catalog slots in this engine"
+  },
+  "shoes": "#1C1C22",
+  "marks": [
+    {
+      "mark": "none",
+      "implementation": "clean face; later grey left eye = TODO_NOT_BUILT (per-eye iris colour not in painter)"
+    }
+  ],
+  "animation": {
+    "requested_style": "sleepy posture, slow shuffle, soft laugh head tilt (your spec -- staging note)",
+    "engine_status": "staging/pose note only in this engine -- no per-character idle/walk/run clip asset exists; renderer uses generic locomotion + bounce/moves poses. TODO only if a hero close-up needs a custom retargeted clip."
+  },
+  "voice": {
+    "profile": "light, friendly, casual, soft laugh",
+    "engine_status": "documentation-only in this engine -- narration is one clip-level voice (settings.json); per-character voices need custom two-voice audio scripts."
+  },
+  "personality": "Sleepy and gentle; an easy laugh over failing eyes and old loyalty.",
+  "canonical_flags": [
+    "Canon: naturally BROWN hair (black = God Dog dyed era), shaggy/mullet, eyesight fails mid-series, glasses + uniform after surgery"
+  ],
+  "conflicts_rule_wins": [
+    "pastel-pink Johan in your spec is wrong for Johan -- pink is DG/James. Engine follows canon. Your pale untucked button-up is close to the engine shirt paint."
+  ],
+  "todo": [
+    "TODO glasses face accessory for post-surgery era",
+    "TODO grey-eye variant if you shoot the later arc",
+    "TODO eye-covering fringe variant only if you want the God-Dog silhouette (eyes must still read on camera)"
+  ],
+  "files": {
+    "r6_spec": "avatars_classic/johan.json",
+    "built_r15": "assets/avatars_r15/johan_r15/",
+    "face_r6_256": "assets/generated/faces_classic/johan.png",
+    "face_1024": "assets/generated/faces/johan.png"
+  }
+}

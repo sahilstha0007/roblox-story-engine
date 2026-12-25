@@ -1,0 +1,18 @@
+{
+ "id": 9680600452,
+ "name": "school bus",
+ "size_studs": [
+  9.81684843294967,
+  45.836131277878536,
+  11.882055083106161
+ ],
+ "textured": [],
+ "stats": {
+  "parts": 128,
+  "wedges": 0,
+  "meshes": 127,
+  "unions": 264,
+  "skipped": 248,
+  "mesh_fail": 4
+ }
+}
