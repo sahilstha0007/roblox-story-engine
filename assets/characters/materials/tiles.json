@@ -1,0 +1,62 @@
+{
+ "canvas": {
+  "luma_mean": 0.5809,
+  "luma_std": 0.0581,
+  "rough_mean": 0.5883,
+  "rough_std": 0.0756,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "cotton": {
+  "luma_mean": 0.6851,
+  "luma_std": 0.0144,
+  "rough_mean": 0.8017,
+  "rough_std": 0.0531,
+  "size": [
+   1024,
+   1025
+  ]
+ },
+ "denim": {
+  "luma_mean": 0.3961,
+  "luma_std": 0.0357,
+  "rough_mean": 0.7897,
+  "rough_std": 0.0613,
+  "size": [
+   1024,
+   1029
+  ]
+ },
+ "fur": {
+  "luma_mean": 0.8376,
+  "luma_std": 0.0456,
+  "rough_mean": 0.7018,
+  "rough_std": 0.157,
+  "size": [
+   1024,
+   1009
+  ]
+ },
+ "leather": {
+  "luma_mean": 0.1988,
+  "luma_std": 0.0294,
+  "rough_mean": 0.6622,
+  "rough_std": 0.1518,
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "satin": {
+  "luma_mean": 0.6981,
+  "luma_std": 0.0088,
+  "rough_mean": 0.4957,
+  "rough_std": 0.0467,
+  "size": [
+   1024,
+   1042
+  ]
+ }
+}

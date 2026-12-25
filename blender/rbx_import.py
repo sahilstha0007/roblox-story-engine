@@ -9,8 +9,14 @@ Rotate a joint empty to pose that limb (R6 parts are rigid, exactly like in Robl
 import json
 import os
 
+import sys
+
 import bpy
 from mathutils import Vector
+
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
 
 
 def conv(p):
@@ -145,10 +151,19 @@ def import_avatar(avatar_dir, name=None):
     root = _empty(name + "_root", col, 1.0)          # at the feet
     parts, joints = {}, {}
     body_mats = {}
+    pbr = data.get("body_pbr")                       # baked 2K PBR atlas (bounce/characters/clothing.py)
+    from bounce.characters import materials as _pbr_mats
 
     def body_mat_for(tex):
         if tex not in body_mats:          # R6: one atlas (body.png); R15: one texture per limb (limb_*.png)
-            body_mats[tex] = body_material("%s_%s" % (name, tex[:-4]), os.path.join(avatar_dir, tex))
+            if pbr and tex == "body.png":
+                body_mats[tex] = _pbr_mats.build_body_material(
+                    "%s_body" % name,
+                    os.path.join(avatar_dir, pbr["albedo"]), os.path.join(avatar_dir, pbr["normal"]),
+                    os.path.join(avatar_dir, pbr["rough"]), os.path.join(avatar_dir, pbr["ao"]),
+                    preset=pbr.get("preset", "cotton"))
+            else:
+                body_mats[tex] = body_material("%s_%s" % (name, tex[:-4]), os.path.join(avatar_dir, tex))
         return body_mats[tex]
 
     # Topological order: parents before children (works for both R6 and R15)
@@ -162,7 +177,11 @@ def import_avatar(avatar_dir, name=None):
     order = sorted(data["parts"], key=depth)
     for pname in order:
         p = data["parts"][pname]
-        if p["texture"] == "body.png" or p["texture"].startswith("limb_"):
+        pm = p.get("material")                   # optional PBR preset on a part (UVs in studs)
+        if pm:
+            mat = _pbr_mats.build_material("%s_%s" % (name, pname), pm["preset"], tint=pm.get("tint"),
+                                           uv_scale=pm.get("uv_scale", 1.0))
+        elif p["texture"] == "body.png" or p["texture"].startswith("limb_"):
             mat = body_mat_for(p["texture"])
         else:
             mat = head_material(name + "_head", os.path.join(avatar_dir, p["texture"]), p["color"])
@@ -205,8 +224,13 @@ def import_avatar(avatar_dir, name=None):
     _is_r15 = data.get("rig_type") == "R15" or data.get("rig") == "R15" or "LowerTorso" in data["parts"]
     for a in data["accessories"]:
         tex = os.path.join(avatar_dir, a["texture"]) if a["texture"] else None
-        mat = accessory_material("%s_acc_%s" % (name, a["id"]), tex, a["tint"],
-                                 roughness=a.get("roughness", 0.7), specular=a.get("specular", 0.5))
+        am = a.get("material")                   # PBR accessory: preset + stud-space UVs
+        if am:
+            mat = _pbr_mats.build_material("%s_acc_%s" % (name, a["id"]), am["preset"],
+                                           tint=am.get("tint", a.get("tint")), uv_scale=am.get("uv_scale", 1.0))
+        else:
+            mat = accessory_material("%s_acc_%s" % (name, a["id"]), tex, a["tint"],
+                                     roughness=a.get("roughness", 0.7), specular=a.get("specular", 0.5))
         ob = make_mesh("%s_%s" % (name, a["name"]), a, mat, col)
         p_ob = parts[a["part"]]
         ob.parent = p_ob
