@@ -20,6 +20,7 @@ bounce/clips/*/frames/
 bounce/clips/*/cache/
 bounce/out/reports/_bench/
 assets/cache/
+assets/characters/items/
 *.pyc
 __pycache__/
 .venv/
