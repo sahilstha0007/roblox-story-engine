@@ -9,7 +9,7 @@ import numpy as np
 from PIL import Image
 from PIL.PngImagePlugin import PngInfo
 
-ROOT = os.path.expanduser("~/town-story-engine")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUILT = os.path.join(ROOT, "assets", "avatars_classic")
 
 REMY = 139952763739095

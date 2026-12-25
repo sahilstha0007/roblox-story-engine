@@ -3,6 +3,7 @@ body-colour base layers, then pants, then shirt, drawn with Roblox's own
 compositing meshes (content/avatar/compositing/*.mesh).
 """
 import glob
+import json
 import os
 
 import numpy as np
@@ -12,9 +13,15 @@ from .mesh import parse_mesh
 
 ATLAS_W, ATLAS_H = 1024, 512
 
+# Portable copy of Roblox's R6 compositing meshes (extracted once from the local
+# install): lets the atlas be rebuilt on any machine, with or without Roblox.
+BUNDLED_MESHES = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                              "assets", "characters", "templates", "compositing.json")
+_BUNDLED = None
+
 
 def roblox_content_dir():
-    base = os.path.join(os.environ["LOCALAPPDATA"], "Roblox", "Versions")
+    base = os.path.join(os.environ.get("LOCALAPPDATA", ""), "Roblox", "Versions")
     hits = glob.glob(os.path.join(base, "*", "content", "avatar", "compositing"))
     if not hits:
         raise FileNotFoundError("Roblox install not found under %s" % base)
@@ -22,8 +29,16 @@ def roblox_content_dir():
 
 
 def _load(name):
-    path = os.path.join(roblox_content_dir(), "avatar", "compositing", name + ".mesh")
-    return parse_mesh(open(path, "rb").read())
+    global _BUNDLED
+    try:
+        path = os.path.join(roblox_content_dir(), "avatar", "compositing", name + ".mesh")
+        return parse_mesh(open(path, "rb").read())
+    except FileNotFoundError:
+        if _BUNDLED is None:
+            _BUNDLED = json.load(open(BUNDLED_MESHES)) if os.path.exists(BUNDLED_MESHES) else {}
+        if name not in _BUNDLED:
+            raise FileNotFoundError("compositing mesh %s is not bundled in %s" % (name, BUNDLED_MESHES))
+        return _BUNDLED[name]
 
 
 def _sample(src, u, v):

@@ -4,7 +4,7 @@ import json, os, sys, copy, shutil
 import numpy as np
 from PIL import Image
 
-ROOT = os.path.expanduser("~/town-story-engine")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))

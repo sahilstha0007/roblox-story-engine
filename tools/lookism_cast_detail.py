@@ -11,7 +11,7 @@ import json, os, sys
 import numpy as np
 from PIL import Image
 
-ROOT = os.path.expanduser("~/town-story-engine")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 sys.path.insert(0, ROOT)
 import pretty_dress as pd

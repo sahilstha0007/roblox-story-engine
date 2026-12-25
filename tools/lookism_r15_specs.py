@@ -12,7 +12,7 @@ avatars_classic/ (already cached), everything else is TODO + description.
 """
 import json, os, sys
 
-ROOT = os.path.expanduser("~/town-story-engine")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from r15_male import MALE_CAST, MALE_PRESETS
 from r15_female import FEMALE_CAST, FEMALE_PRESETS

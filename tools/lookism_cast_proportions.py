@@ -16,7 +16,7 @@ NOTE: not idempotent - always rebuild from specs before running.
 import json, os, sys
 import numpy as np
 
-ROOT = os.path.expanduser("~/town-story-engine")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUILT = os.path.join(ROOT, "assets", "avatars_classic")
 BASE_H = 5.1          # stock R6 total height in studs (floor 0 -> head top 5.1)
 

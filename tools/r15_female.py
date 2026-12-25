@@ -4,7 +4,7 @@ import argparse
 import os
 import sys
 
-ROOT = os.path.expanduser("~/town-story-engine")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from lookism_r15_paint import assign_planar_uvs, paint_character

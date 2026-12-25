@@ -5,7 +5,7 @@ Reference: the 16-character Lookism Roblox Character Set sheet (main / supportin
 Rebuild order: faces -> specs (build) -> paint -> detail -> proportions.
 """
 import json, os, sys, copy
-ROOT = os.path.expanduser("~/town-story-engine")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 sys.path.insert(0, ROOT)
 os.environ.setdefault("LOCALAPPDATA", "/mnt/c/Users/gauta/AppData/Local")

@@ -6,7 +6,7 @@ import os
 import shutil
 import numpy as np
 
-ROOT = os.path.expanduser("~/town-story-engine")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BUILT = os.path.join(ROOT, "assets", "avatars_classic")
 BUILT_R15 = os.path.join(ROOT, "assets", "avatars_r15")
 TEMPLATE = "prashna_r15"

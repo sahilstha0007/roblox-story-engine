@@ -8,7 +8,7 @@ import subprocess
 import sys
 from PIL import Image, ImageDraw
 
-ROOT = os.path.expanduser("~/town-story-engine")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [ROOT, os.path.join(ROOT, "bounce", "core"), os.path.join(ROOT, "bounce", "moves")]
 
 import anim

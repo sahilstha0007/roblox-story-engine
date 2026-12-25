@@ -522,7 +522,7 @@ def paint_character(name, outdir, skin_hex, shoe_hex, r6dir=None):
 
 def polish_prashna_faces_and_shells():
     """Upgrade prashna_r15's expression pack to crisp Manhwa detail while preserving her exact dress & hair."""
-    outdir = os.path.expanduser("~/town-story-engine/assets/avatars_r15/prashna_r15")
+    outdir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "avatars_r15", "prashna_r15")
     if not os.path.isdir(outdir):
         return
     skin = hex2rgb("#D6A47F")

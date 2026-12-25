@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate Lookism character faces (256 classic + 1024 expression face) with the engine's pretty_faces painter."""
 import copy, os, sys
-ROOT = os.path.expanduser("~/town-story-engine")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import pretty_faces as pf
 from PIL import Image, ImageDraw, ImageFilter
